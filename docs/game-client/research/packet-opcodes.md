@@ -13,8 +13,8 @@ Look up the direction first. The same number can mean different things in each d
 
 ## Sources and interpretation
 
-- [Client to server names](../../../Py4GWCoreLib/enums_src/Packet_enums.py) come from `CTO_OPCODES`.
-- [Server to client names](../../../Py4GWCoreLib/PacketSniffer.py) come from `STOC_HEADER_NAMES`.
+- [Client to server names](../../../apps/py4gw/engine/game_data/packet_enums.py) come from `CTO_OPCODES`.
+- [Server to client names](../../../apps/py4gw/engine/game/native/PacketSniffer.py) come from `STOC_HEADER_NAMES`.
 - [Legacy listener names](../../../Examples%20and%20tests/Legacy%20code%20and%20tests/Packet-UI-Listener/msgs.py) come from `game_cmsg_names` and `game_smsg_names`. The table preserves both declarations for server header `0x00E2`. Python retains only the last value when loading that dictionary.
 
 To refresh this list, read the dictionary declarations in source order, group by direction and numeric header, and keep each legacy declaration. Exclude authentication messages, payload lengths and generic value IDs. See the [packet sniffer reference](packet-sniffers-reference.md) for the capture interfaces.
