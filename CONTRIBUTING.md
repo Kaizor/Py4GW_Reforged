@@ -49,7 +49,7 @@ dev/                find.py, check.py, catalogue.py and the tests
 docs/               How things work
 ```
 
-`Settings/` and `json/` hold what users save and are not in the repository. `Py4GW_widget_manager.py` stays in the root
+`apps/py4gw/user_data/` and `apps/launcher/user_data/` hold what users save and are not in the repository. `Py4GW_widget_manager.py` stays in the root
 because the DLL starts it from there.
 
 ## Add a widget

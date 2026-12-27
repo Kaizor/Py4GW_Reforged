@@ -821,8 +821,8 @@ def _prepare_per_profile_gmod_folder(profile: GameProfile) -> str:
     gMod resolves modlist.txt relative to wherever its *injected* DLL module
     actually lives, not wherever the canonical DLL sits on disk -- confirmed
     from gMod's own source and GWxLauncher's tested PreparePerProfileGModFolder.
-    So each profile gets its own folder (RELAY 066: `<mod repo root>\\Settings\\
-    Py4GW_Reforged_Launcher\\accounts\\<profile.id>\\` -- moved off %AppData%
+    So each profile gets its own folder (RELAY 066: `<mod repo root>\\apps\\
+    launcher\\user_data\\accounts\\<profile.id>\\` -- moved off %AppData%
     together with accounts.json/launcher_settings.json, same "everything
     stays inside the repo" requirement) containing:
 
@@ -861,7 +861,7 @@ def _prepare_per_profile_gmod_folder(profile: GameProfile) -> str:
     failing) rather than swallowing it -- the caller aborts the launch on
     this, same as any other injection-prep failure in this pipeline.
     """
-    folder = mod_root.resolve_mod_repo_path() / "Settings" / "Py4GW_Reforged_Launcher" / "accounts" / profile.id
+    folder = mod_root.resolve_mod_repo_path() / mod_root.USER_DATA_DIR / "accounts" / profile.id
     folder.mkdir(parents=True, exist_ok=True)
 
     dll_dest = folder / f"gMod_{os.getpid()}_{time.time_ns()}.dll"

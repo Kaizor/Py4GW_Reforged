@@ -22,11 +22,11 @@ lifecycle to manage** — you construct it and read/write; the file takes care o
 
 Scopes (where the file lives, and when it binds)
 ------------------------------------------------
-- ``"account"`` (default) → ``settings/<email>/<name>``. **Per-account** preferences. The file is
+- ``"account"`` (default) → ``user_data/<email>/<name>``. **Per-account** preferences. The file is
   *staged* until the account anchor (the logged-in email) resolves, then binds automatically. In
   practice the email is already present by the time any script runs, so reads/writes behave
   normally from the first frame.
-- ``"global"``  → ``settings/Global/<name>``. **Shared across every account** on the machine.
+- ``"global"``  → ``user_data/global/<name>``. **Shared across every account** on the machine.
   Binds immediately.
 
 There is deliberately **no ``"root"`` scope** — every named document lives strictly under
@@ -109,10 +109,10 @@ class Settings:
 
     @classmethod
     def account_emails(cls) -> list[str]:
-        """Enumerate persisted account profiles under the project Settings root.
+        """Enumerate persisted account profiles in the user_data folder.
 
         ``PySystem`` owns discovery of the active project root. This method inspects only its
-        ``Settings`` child and returns directory names that have account-email shape. It takes no
+        ``apps/py4gw/user_data`` folder and returns directory names that have account-email shape. It takes no
         path argument, so callers cannot redirect enumeration outside the persistence root.
         """
 
@@ -120,10 +120,10 @@ class Settings:
             projects_path = str(PySystem.Console.get_projects_path() or "").strip()
             if not projects_path:
                 return []
-            settings_root = Path(projects_path) / "Settings"
+            user_data = Path(projects_path) / "apps" / "py4gw" / "user_data"
             emails = [
                 entry.name.strip()
-                for entry in settings_root.iterdir()
+                for entry in user_data.iterdir()
                 if entry.is_dir() and "@" in entry.name and entry.name.strip()
             ]
             return sorted(set(emails), key=str.casefold)
@@ -368,7 +368,7 @@ class Settings:
     # ------------------------------------------------------------------
     # Cross-account copy (this document -> another account's file on disk).
     #
-    # Copies from THIS account's document into settings/<target_email>/<name>.
+    # Copies from THIS account's document into user_data/<target_email>/<name>.
     # Overlay semantics: keys present in the source overwrite the target; other
     # target keys are left untouched. This is a disk write on the target's file;
     # the target's running client picks it up on its next reload (a

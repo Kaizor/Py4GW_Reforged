@@ -363,7 +363,7 @@ class ShellBridge:
         """Real, read-only data path (RELAY 010) -- loads whatever's actually on
         disk via launcher_core.accounts_store (RELAY 066: was profile_store's
         %APPDATA% profiles.json/teams.json before this; now the same
-        Settings/Py4GW_Reforged_Launcher/accounts.json this repo's other
+        apps/launcher/user_data/accounts.json this repo's other
         tools already read). No caching: called once per page load, cheap
         enough (small local JSON file) that staleness isn't worth the
         complexity yet.
@@ -776,10 +776,10 @@ class ShellBridge:
         fingerprints, never plaintext (see accounts_store.diagnose_legacy_file).
 
         Diagnoses the ORIGINAL pre-migration root-level accounts.json, not
-        the already-migrated Settings/ copy -- _ensure_migrated() never
+        the already-migrated user_data/ copy -- _ensure_migrated() never
         touches the root file (it's the permanent, untouched de facto
         backup, per its own docstring), but by the time a user notices
-        something's wrong, the Settings/ copy already has this app's own
+        something's wrong, the user_data/ copy already has this app's own
         `id` on every profile, which would trivially match the `id` dedup
         key and show every entry as "new" regardless of what actually
         happened during the real import. Falls back to whatever

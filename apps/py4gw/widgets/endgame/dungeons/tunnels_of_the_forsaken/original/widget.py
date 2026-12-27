@@ -83,7 +83,7 @@ _activate_pcons: bool = True
 _use_summoning_stone: bool = True
 
 
-_BOT_SCRIPT_DIR = os.path.join(PySystem.Console.get_projects_path(), "Widgets", "Automation", "Bots", "Missions", "Dungeons")  # Kept from before this was a widget, so saved files are still found.
+_BOT_SCRIPT_DIR = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/user_data/global/Widgets", "Automation", "Bots", "Missions", "Dungeons")
 _hero_team = HeroTeam(file=os.path.join(_BOT_SCRIPT_DIR, f"{MODULE_NAME} Heroes.json"), default_templates={})
 
 _party_mode = PartyMode(_settings_ini, _hero_team)

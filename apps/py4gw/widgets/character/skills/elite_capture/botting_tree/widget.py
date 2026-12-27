@@ -8479,7 +8479,7 @@ def LoadSecondaryBuild(profession: LocalProfession) -> BehaviorTree.ActionNode:
 # HERO TEAM CONFIGURATION (ported from Reputation Farmer BT)
 # ============================================================================
 
-BOT_BASE_DIR = os.path.join(PySystem.Console.get_projects_path(), "Widgets", "Automation", "Helpers", "Elite Skills")  # Kept from before this was a widget, so saved files are still found.
+BOT_BASE_DIR = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/user_data/global/Widgets", "Automation", "Helpers", "Elite Skills")
 PARTY_FORMATION_CONFIG_PATH = os.path.join(BOT_BASE_DIR, "Elite Skills Capture Party Formation.json")
 
 formations = HeroFormations(PARTY_FORMATION_CONFIG_PATH)

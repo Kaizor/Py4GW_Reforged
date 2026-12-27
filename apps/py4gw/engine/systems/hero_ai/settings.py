@@ -117,9 +117,9 @@ class Settings:
         self._instance_initialized = True
 
         # Two self-throttling native documents, one per scope (no merging):
-        #   * global  -> settings/Global/Widgets/Config/HeroAI.ini  ([General] + hotbar definitions,
+        #   * global  -> user_data/global/Widgets/Config/HeroAI.ini  ([General] + hotbar definitions,
         #                shared across every account on the machine)
-        #   * account -> settings/<email>/HeroAI.ini                (per-account: hero-panel positions,
+        #   * account -> user_data/<email>/HeroAI.ini                (per-account: hero-panel positions,
         #                hotbar positions, resurrection scroll — native picks the folder from the
         #                logged-in account; it can only ever address the LOCAL client's file)
         # Both bind/load/seed and autosave themselves (see Settings docstring); there is no file
@@ -236,7 +236,7 @@ class Settings:
         account_email = Player.GetAccountEmail()
 
         if account_email:
-            # Native "account" scope resolves to settings/<logged-in email>/HeroAI.ini on its own;
+            # Native "account" scope resolves to user_data/<logged-in email>/HeroAI.ini on its own;
             # there is no path to build. The (name, scope) pair is a process-wide singleton, so this
             # is the SAME object every call for the local account.
             self.account_ini_handler = NativeSettings("HeroAI.ini", "account")

@@ -20,7 +20,6 @@ module_name = "Survival Title Helper"
 
 script_directory = os.path.dirname(os.path.abspath(__file__))
 root_directory = PySystem.Console.get_projects_path()
-ini_file_location = os.path.join(root_directory, "Widgets/Config/Survival Title Helper.ini")
 
 ini_handler = Settings("Widgets/Config/Survival Title Helper.ini", "global")
 sync_timer = Timer()

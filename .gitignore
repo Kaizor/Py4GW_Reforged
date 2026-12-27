@@ -24,7 +24,11 @@ Py4GW_injection_log.txt
 /.vs/
 /demo_diagnostics
 
-# What the DLL saves for each account while playing. The defaults are in apps/py4gw/engine/basics/assets/defaults/.
+# What each app saves for the user, including the launcher's accounts. The defaults are in
+# apps/py4gw/engine/basics/assets/defaults/.
+/apps/py4gw/user_data/
+/apps/launcher/user_data/
+# Where that was before. Copies may still be there.
 /Settings/
 /json/
 

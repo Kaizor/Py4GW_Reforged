@@ -10,7 +10,7 @@ silently discard whichever other setting was already stored, the moment a
 second setting was added.
 
 RELAY 066: relocated from `%APPDATA%\\Py4GW_Reforged_Launcher\\` into
-`Settings/Py4GW_Reforged_Launcher/` under the mod repo, per Apo's "everything
+`apps/launcher/user_data/` under the mod repo, per Apo's "everything
 stays inside the repo" requirement -- same real reasoning as accounts_store's
 own relocation (see that module's docstring). Deliberately resolved via
 mod_root._mod_root() directly, NOT mod_root.resolve_mod_repo_path() (the
@@ -28,10 +28,9 @@ import json
 from pathlib import Path
 from typing import Optional
 
+from launcher_core.mod_root import USER_DATA_DIR
 from launcher_core.mod_root import _mod_root
 
-SETTINGS_SUBDIR = "Settings"
-LAUNCHER_SETTINGS_DIR = "Py4GW_Reforged_Launcher"
 SETTINGS_FILENAME = "launcher_settings.json"
 
 # Reasonable default within bulk_launch.py's [MIN_PACING_SECONDS, MAX_PACING_SECONDS]
@@ -57,7 +56,7 @@ DEFAULT_PY4GW_INJECTION_DELAY_SECONDS = 3.0
 
 
 def default_settings_path() -> Path:
-    return _mod_root() / SETTINGS_SUBDIR / LAUNCHER_SETTINGS_DIR / SETTINGS_FILENAME
+    return _mod_root() / USER_DATA_DIR / SETTINGS_FILENAME
 
 
 def _load_all(path: Path) -> dict:

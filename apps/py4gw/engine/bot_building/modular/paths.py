@@ -53,8 +53,8 @@ def recipe_files() -> dict[str, Path]:
 
 
 def modular_settings_root() -> str:
-    return str(Path(project_root()) / "Settings" / "ModularBot")
+    return str(Path(project_root()) / "apps" / "py4gw" / "user_data" / "global" / "ModularBot")
 
 
 def modular_logs_root() -> str:
-    return str(Path(project_root()) / "Logs" / "modular_bot")
+    return str(Path(project_root()) / "apps" / "py4gw" / "user_data" / "logs" / "modular_bot")

@@ -62,7 +62,6 @@ DIAGNOSTIC_HEARTBEAT_MS = 15 * 1000
 BLESSING_GOLD = 500
 
 # Hero team setup
-BOT_BASE_DIR = os.path.join(PySystem.Console.get_projects_path(), "Widgets", "Automation", "Bots", "Farmers", "Titles")  # Kept from before this was a widget, so saved files are still found.
 # Default skillbar templates per hero.
 
 PCON_UPKEEPS: Tuple[int, ...] = tuple(

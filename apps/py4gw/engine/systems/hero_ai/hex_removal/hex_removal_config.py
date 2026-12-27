@@ -1,10 +1,10 @@
 """Per-character persistence for hex-removal priority overrides.
 
 Backed by the sanctioned :class:`JsonFactory` (account scope). The account is
-already the jail namespace (``json/<email>/...``), so a single per-account
+already the jail namespace (``user_data/<email>/...``), so a single per-account
 document holds every character's config keyed by character name:
 
-    json/<account_email>/HeroAI/HexRemoval.json
+    user_data/<account_email>/HeroAI/HexRemoval.json
         characters/<character_name>/schema
         characters/<character_name>/debug/hex_removal_locks
         characters/<character_name>/hexes/<hex_name>/{caster,ranged_martial,melee,by_profession}

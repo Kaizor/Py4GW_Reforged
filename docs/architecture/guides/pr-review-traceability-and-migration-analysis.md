@@ -202,8 +202,8 @@ Classify the file before naming a destination:
 
 1. **Mutable runtime document:** use the concrete `JsonFactory` object. Do not
    hand-write a feature-local path. `JsonFactory(name)` owns account-scoped
-   storage under `json/<account>/<name>`; `JsonFactory(name, "global")` owns
-   shared storage under `json/Global/<name>`.
+   storage under `user_data/<account>/<name>`; `JsonFactory(name, "global")` owns
+   shared storage under `user_data/global/<name>`.
 2. **Modular behavior-tree recipe:** use `apps/py4gw/engine/bot_building/modular/recipes/<topic>/` only when the
    file satisfies the current modular recipe contract and is consumed by the
    modular JSON compiler. A file that merely contains route notes, captures, or
@@ -820,11 +820,11 @@ The folder jail is part of the persistence contract, not an implementation
 detail:
 
 - INI persistence MUST use the concrete `Settings` class and remains under
-  `settings/<email>/<name>` for account scope or `settings/Global/<name>` for
+  `user_data/<email>/<name>` for account scope or `user_data/global/<name>` for
   global scope.
 - JSON and structured persistence MUST use the concrete `JsonFactory` class
-  and remains under `json/<email>/<name>` for account scope or
-  `json/Global/<name>` for global scope.
+  and remains under `user_data/<email>/<name>` for account scope or
+  `user_data/global/<name>` for global scope.
 - JSON has no root scope. The only project-root persistence exception is
   `Py4GW.ini`, accessed only through the hardcoded path-less
   `Settings.py4gw_ini()` accessor.

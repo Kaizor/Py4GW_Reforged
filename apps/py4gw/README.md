@@ -1,6 +1,7 @@
 # Start here
 
-Everything that runs inside the game is in one of three folders:
+Everything that runs inside the game is in one of three folders. A fourth, `user_data/`, appears when you play and holds
+what you save:
 
 ```text
 apps/py4gw/

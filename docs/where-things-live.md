@@ -190,13 +190,15 @@ So code moves at most once: from a widget to `_shared` or `engine/` when a secon
 
 ## 7. Engine
 
-First, three things that don't depend on a layer:
+First, four things that don't depend on a layer:
 
 - Fonts, styles, default settings and pictures that `engine/` uses go to `basics/assets/<kind>/`. So do the complete sets
   of game pictures, such as skills, items and professions, and the Py4GW logo.
 - Pictures for widgets live with the widgets. One widget's menu icon is `icon.png` in its folder, with its other pictures
   beside it. A picture for several widgets goes to their nearest `_shared/`. If those widgets are in different top-level
   folders, each keeps its own copy.
+- What the user saves goes to `apps/py4gw/user_data/`, through `Settings` or `JsonFactory`, never to a widget's folder. The
+  launcher uses `apps/launcher/user_data/`. Git ignores both.
 - `startup.py` stays directly in `engine/`. Nothing else does.
 
 Everything else goes in the **first layer that fits**. A layer may import the layers above it in this table, never the ones

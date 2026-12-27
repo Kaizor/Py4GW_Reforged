@@ -12,10 +12,10 @@ Persistence ownership is strict:
 - No other persistence handler, wrapper, protocol, provider, repository,
   adapter, or bypass is allowed, even when it delegates internally to
   `Settings` or `JsonFactory`.
-- Account-scoped INI documents remain under `settings/<email>/<name>` and
-  global INI documents under `settings/Global/<name>`.
-- Account-scoped JSON documents remain under `json/<email>/<name>` and global
-  JSON documents under `json/Global/<name>`.
+- Account-scoped INI documents remain under `user_data/<email>/<name>` and
+  global INI documents under `user_data/global/<name>`.
+- Account-scoped JSON documents remain under `user_data/<email>/<name>` and global
+  JSON documents under `user_data/global/<name>`.
 - JSON has no root scope. The only project-root exception is `Py4GW.ini`,
   reached through `Settings.py4gw_ini()`.
 

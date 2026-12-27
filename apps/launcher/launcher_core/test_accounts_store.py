@@ -678,7 +678,7 @@ class TestGitTrackingCheck(unittest.TestCase):
         subprocess.run(["git", "init", "-q"], cwd=self.repo_root, check=True)
         subprocess.run(["git", "config", "user.email", "test@test.com"], cwd=self.repo_root, check=True)
         subprocess.run(["git", "config", "user.name", "Test"], cwd=self.repo_root, check=True)
-        self.accounts_path = self.repo_root / "Settings" / "Py4GW_Reforged_Launcher" / "accounts.json"
+        self.accounts_path = self.repo_root / "apps" / "launcher" / "user_data" / "accounts.json"
         self.accounts_path.parent.mkdir(parents=True)
         self.accounts_path.write_text("{}", encoding="utf-8")
 
@@ -690,7 +690,7 @@ class TestGitTrackingCheck(unittest.TestCase):
 
     def test_tracked_file_reads_true(self):
         subprocess.run(
-            ["git", "add", "Settings/Py4GW_Reforged_Launcher/accounts.json"], cwd=self.repo_root, check=True
+            ["git", "add", "apps/launcher/user_data/accounts.json"], cwd=self.repo_root, check=True
         )
         subprocess.run(["git", "commit", "-q", "-m", "test"], cwd=self.repo_root, check=True)
         self.assertTrue(accounts_store.is_accounts_file_tracked(self.accounts_path))

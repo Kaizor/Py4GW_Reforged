@@ -47,7 +47,7 @@ RUN_RETRY_TIMEOUT_MS = 30 * 60 * 1000
 BLESSING_GOLD = 500
 
 # Hero team setup
-BOT_BASE_DIR = os.path.join(PySystem.Console.get_projects_path(), "Widgets", "Automation", "Bots", "Farmers", "Titles")  # Kept from before this was a widget, so saved files are still found.
+BOT_BASE_DIR = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/user_data/global/Widgets", "Automation", "Bots", "Farmers", "Titles")
 PARTY_FORMATION_CONFIG_PATH = os.path.join(BOT_BASE_DIR, "Reputation Farmer Party Formation.json")
 
 # Chest-watchdog allowlist for chest gadget models that `GetNearestChest` does

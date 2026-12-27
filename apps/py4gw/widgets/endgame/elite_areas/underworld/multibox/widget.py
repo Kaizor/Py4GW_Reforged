@@ -77,7 +77,6 @@ MODULE_ICON = "apps/py4gw/widgets/endgame/elite_areas/underworld/_shared/underwo
 BOT_NAME    = "Underworld"
 
 # ── Persistent configuration (INI file) ──────────────────────────────────────
-_ini_file = os.path.join(PySystem.Console.get_projects_path(), "Widgets", "Config", "UnderworldBot.ini")
 _ini = Settings("Widgets/Config/UnderworldBot.ini", "global")
 
 # ── Consumable definitions ──────────────────────────────────────────────────

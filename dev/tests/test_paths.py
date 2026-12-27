@@ -19,6 +19,8 @@ SOURCES = ("apps/py4gw", "apps/bridge")
 TOP_FOLDERS = ("apps", "Plugins", "Gameplay", "Py4GWCoreLib", "Assets", "Sources")
 KNOWN = re.compile(rf"(?:{'|'.join(TOP_FOLDERS)})(?:/[^/]+)+/?")
 WIDGETS = "apps/py4gw/widgets/"
+# Made when something is saved, so not in the repository.
+USER_DATA = "apps/py4gw/user_data"
 TEXTURES = "apps/py4gw/engine/basics/assets/textures/"
 # Complete sets of game pictures, and the Py4GW logo. Widgets may use these from the engine.
 FOR_EVERYONE = tuple(TEXTURES + name for name in ("Consumables/", "Item Models/", "Profession_Icons/", "Skill_Icons/", "Reforged_Icon.png"))
@@ -63,7 +65,7 @@ class PathTests(unittest.TestCase):
             for file in (ROOT / source).rglob("*.py"):
                 for line, text in literal_paths(ast.parse(file.read_text(encoding="utf-8-sig"))):
                     path = text.replace("\\", "/")
-                    if KNOWN.fullmatch(path) and not (ROOT / path).exists():
+                    if KNOWN.fullmatch(path) and not path.startswith(USER_DATA) and not (ROOT / path).exists():
                         missing.append(f"{file.relative_to(ROOT).as_posix()}:{line}: {path}")
         self.assertEqual(sorted(set(missing)), [])
 

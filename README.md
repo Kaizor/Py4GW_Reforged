@@ -99,7 +99,8 @@ https://github.com/apoguita/Py4GW_Reforged_Native
     apps/bridge/               Lets external tools and MCP clients talk to the game
     Py4GW_widget_manager.py    Started by the DLL; loads the widgets
 
-While you play, `Settings/` and `json/` appear next to the DLL with what the bots save. They are not part of the repository.
+What you save goes to `apps/py4gw/user_data/`: `global/` for all your accounts, and one folder per account. The launcher keeps
+your accounts in `apps/launcher/user_data/`. Neither is part of the repository.
 
 **This layout needs a new `Py4GW.dll`.** The current one looks for these files in their old place, next to itself:
 
@@ -108,6 +109,10 @@ While you play, `Settings/` and `json/` appear next to the DLL with what the bot
 | `offsets/` | `apps/py4gw/engine/game/native/offsets/` |
 | `Assets/Fonts/` | `apps/py4gw/engine/basics/assets/fonts/` |
 | `Settings/Defaults/` | `apps/py4gw/engine/basics/assets/defaults/settings/` |
+| `Settings/` and `json/` | `apps/py4gw/user_data/`, together |
+| `Settings/Py4GW_Reforged_Launcher/` | `apps/launcher/user_data/` |
+
+Move your own files the same way if you used an older version.
 
 A folder under `apps/py4gw/widgets/` is loaded when it holds a `widget.json` and a `widget.py`.
 

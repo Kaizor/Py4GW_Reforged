@@ -19,7 +19,7 @@ class EnemyBlacklist:
     Singleton that manages a set of enemy model IDs and names which should be
     completely ignored by the combat system (no targeting, no aggro detection).
 
-    Persisted to Settings/Global/HeroAI/EnemyBlacklist.ini.
+    Persisted to user_data/global/HeroAI/EnemyBlacklist.ini.
     The IniHandler reloads the file whenever its mtime changes, so changes
     made by any other game instance are picked up automatically on the next
     call to contains() / get_all().

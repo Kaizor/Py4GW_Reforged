@@ -79,8 +79,6 @@ _MERCHANT_SECTION     = "BDS Merchant"
 _ALT_SALVAGE_SECTION  = "BDS Alt Salvage Kits"
 _CHAR_NAMES_SECTION   = "Character Names"
 
-_settings_ini_path     = os.path.join(PySystem.Console.get_projects_path(), "Widgets", "Config", f"{BOT_NAME}.ini")
-os.makedirs(os.path.dirname(_settings_ini_path), exist_ok=True)
 _settings_ini  = Settings("Widgets/Config/Shards of Orr.ini", "global")
 _settings_loaded: bool = False
 _save_requested: bool  = False

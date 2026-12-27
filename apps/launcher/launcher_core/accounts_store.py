@@ -1,4 +1,4 @@
-"""RELAY 066: owns `Settings/Py4GW_Reforged_Launcher/accounts.json` -- the
+"""RELAY 066: owns `apps/launcher/user_data/accounts.json` -- the
 single, permanent data store for this app's profiles and teams, replacing
 profile_store.py's `%APPDATA%\\...\\profiles.json`/`teams.json` entirely.
 
@@ -8,9 +8,8 @@ step -- accounts.json itself is the permanent store, forever, with this
 app's own fields added into it rather than copied elsewhere. Separately,
 accounts.json was committed once in this repo's actual initial commit and
 is still reachable from `remotes/upstream/main` with 8 real accounts'
-plaintext credentials -- the reason this file now lives under `Settings/`
-(covered by the existing `Settings/*/` gitignore rule, verified directly
-via `git check-ignore`, zero new lines needed) rather than the mod repo
+plaintext credentials -- the reason this file lives in the
+`user_data/` folder that .gitignore covers rather than the mod repo
 root, and the reason plaintext passwords are converted to a DPAPI blob
 the moment this app ever sees them.
 
@@ -67,19 +66,17 @@ _UNASSIGNED_TEAM_KEY = "__py4gw_reforged_launcher_unassigned__"
 # process restart on its own (a fresh load repopulates it from disk).
 _EXTRA_FIELDS_CACHE: dict[str, dict] = {}
 
-SETTINGS_SUBDIR = "Settings"
-LAUNCHER_SETTINGS_DIR = "Py4GW_Reforged_Launcher"
 ACCOUNTS_FILENAME = "accounts.json"
 
 
 def default_accounts_path() -> Path:
-    """`<resolved mod repo root>/Settings/Py4GW_Reforged_Launcher/accounts.json`
+    """`<resolved mod repo root>/apps/launcher/user_data/accounts.json`
     -- override-aware (mod_root.resolve_mod_repo_path(), not the bare
     _mod_root() default) so this file follows wherever the user's actual,
     currently-configured checkout is, matching Apo's "stays in the repo"
     requirement for whichever repo that actually is.
     """
-    return mod_root.resolve_mod_repo_path() / SETTINGS_SUBDIR / LAUNCHER_SETTINGS_DIR / ACCOUNTS_FILENAME
+    return mod_root.resolve_mod_repo_path() / mod_root.USER_DATA_DIR / ACCOUNTS_FILENAME
 
 
 def _account_from_dict(raw: dict) -> tuple[GameProfile, dict]:

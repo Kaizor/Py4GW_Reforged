@@ -379,12 +379,12 @@ the `hwnd` (or the `pid`) of the one you mean.
 Telling which client is *the one you care about* is not something the bridge can
 answer: eight clients in a guild hall all report themselves as their party's
 leader. The per-account settings tree is the honest signal — `Settings` writes to
-`settings/<account>/<path>`, rooted at the projects path a client reports through
+`apps/py4gw/user_data/<account>/<path>`, rooted at the projects path a client reports through
 `console.call {"method": "get_projects_path"}`:
 
 ```python
 # "which of these eight clients actually ran the vanquish bot?"
-root = Path(projects) / "settings"
+root = Path(projects) / "apps/py4gw/user_data"
 for account_dir in root.iterdir():
     ini = account_dir / "Widgets/Automation/Bots/Vanquish/PyQuishAI_BT/PyQuishAI_BT.ini"
     ...  # the account whose [Settings] is populated is the one with history

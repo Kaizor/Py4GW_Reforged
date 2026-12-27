@@ -1,4 +1,5 @@
 import datetime
+import os
 import time
 
 import PyImGui
@@ -20,9 +21,9 @@ from py4gw.engine.game_data.model_enums import ModelID
 
 module_name = "Farmer Hamnet Bot"
 
-# Create log file with timestamp in current directory
+# Create log file with timestamp in the user_data folder
 log_filename = f"farmer_hamnet_bot_{datetime.datetime.now().strftime('%Y%m%d_%H%M%S')}.log"
-log_filepath = log_filename
+log_filepath = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/user_data/logs", log_filename)
 
 # Bot Configuration
 class BotConfig:
@@ -56,6 +57,7 @@ def write_to_log_file(level, message):
     try:
         timestamp = datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')
         log_entry = f"[{timestamp}] [{level}] {message}\n"
+        os.makedirs(os.path.dirname(log_filepath), exist_ok=True)
         with open(log_filepath, "a", encoding="utf-8") as f:
             f.write(log_entry)
     except Exception:

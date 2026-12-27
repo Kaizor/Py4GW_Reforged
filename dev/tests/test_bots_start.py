@@ -1,4 +1,5 @@
-"""Every widget must import, and every bot must be able to build its steps. Nothing here proves a bot works in game.
+"""Every widget must import, and every bot must be able to build its steps. None may put files in the
+repository root: what they save goes to user_data. Nothing here proves a bot works in game.
 
     python -m unittest discover -s dev/tests
 """
@@ -36,11 +37,13 @@ class BotsStart(unittest.TestCase):
         folders = [path.parent for path in (ROOT / "apps/py4gw/widgets").rglob("widget.json")]
         files = {(folder / "widget.py").relative_to(ROOT).as_posix() for folder in folders}
         files = sorted(file for file in files - NEEDS_REAL_IMGUI if "/_" not in file)
+        root_before = {path.name for path in ROOT.iterdir()}
         with ThreadPoolExecutor(PROCESSES) as pool:
             results = list(pool.map(_check, [files[part::PROCESSES] for part in range(PROCESSES)]))
         problems = [f"{file}: {text}" for result in results for file, texts in result.items() for text in texts]
         self.assertEqual(sum(map(len, results)), len(files), problems)
         self.assertFalse(problems, "\n\n" + "\n\n".join(problems))
+        self.assertEqual({path.name for path in ROOT.iterdir()} - root_before, set(), "Save to user_data, not to the root")
 
 
 if __name__ == "__main__":

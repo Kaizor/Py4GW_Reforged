@@ -111,7 +111,7 @@ injection pipeline needs matching bitness. `proxy_tools`, one of
 `pywebview`'s own dependencies, only ships an sdist — it's pure Python, so
 installing it from source needs no compiler.)
 
-Profile/team data lives at `Settings/Py4GW_Reforged_Launcher/accounts.json`
+Profile/team data lives at `apps/launcher/user_data/accounts.json`
 inside your checkout — the same on-disk format the old standalone
 launcher used, so this app can read an existing one directly on first run
 with no manual import step.
@@ -135,7 +135,7 @@ core flows:
 ## Advanced
 
 A couple of settings live only in `launcher_settings.json` (under
-`Settings/Py4GW_Reforged_Launcher/` inside your checkout, alongside
+`apps/launcher/user_data/` inside your checkout, alongside
 `accounts.json`) with no in-app UI control — most people will never need
 to touch these, but they're there as a manual escape hatch. (The mod
 repository's own local *path* has a real Browse button in App Settings →

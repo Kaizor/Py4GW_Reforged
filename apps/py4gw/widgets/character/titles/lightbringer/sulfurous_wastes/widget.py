@@ -135,7 +135,7 @@ def _rebuild_tree_for_party_mode() -> None:
     _botting_tree = None
 
 
-_BOT_SCRIPT_DIR   = os.path.join(PySystem.Console.get_projects_path(), "Widgets", "Automation", "Bots", "Farmers", "Titles")  # Kept from before this was a widget, so saved files are still found.
+_BOT_SCRIPT_DIR   = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/user_data/global/Widgets", "Automation", "Bots", "Farmers", "Titles")
 _hero_team = HeroTeam(file=os.path.join(_BOT_SCRIPT_DIR, f"{BotSettings.BOT_NAME} Heroes.json"), default_templates={})
 _party_mode = PartyMode(_settings_ini, _hero_team)
 _bag_limits = BagLimits(_settings_ini, kits=ANY_ID_KITS)

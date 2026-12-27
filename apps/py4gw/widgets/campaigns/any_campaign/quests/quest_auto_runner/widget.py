@@ -123,7 +123,6 @@ except NameError:
     script_directory = os.getcwd()
 
 root_directory = PySystem.Console.get_projects_path()
-ini_file_location = os.path.join(root_directory, "Widgets/Config/Quest Auto-Runner.ini")
 ini_handler = Settings("Widgets/Config/Quest Auto-Runner.ini", "global")
 
 sync_timer = Timer()

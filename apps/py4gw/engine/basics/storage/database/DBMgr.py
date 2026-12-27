@@ -60,8 +60,8 @@ def _get_projects_path() -> Path:
 
 
 def _get_data_path() -> Path:
-    """Where the user's databases are: `data/` in the repository root, made when a database is first used."""
-    return (_get_projects_path() / "data").resolve()
+    """Where the user's databases are: `user_data/databases/`, made when a database is first used."""
+    return (_get_projects_path() / "apps/py4gw/user_data/databases").resolve()
 
 
 # ---------------------------------------------------------------------------

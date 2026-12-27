@@ -26,6 +26,9 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+# What this launcher saves, from the mod root. Ignored by git: it holds accounts.
+USER_DATA_DIR = Path("apps/launcher/user_data")
+
 _MOD_ROOT = Path(__file__).resolve().parents[3]  # <mod root>/apps/launcher/launcher_core/mod_root.py
 
 # How many directories up from the exe (inclusive of the exe's own directory,

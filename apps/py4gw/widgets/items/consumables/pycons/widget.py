@@ -113,7 +113,7 @@ def pycons_should_consume_broadcast_item(model_id: int) -> bool:
 import os
 
 # Native-Settings document name for the Pycons account MAIN config. Account scope
-# resolves to settings/<email>/Widgets/Pycons/Pycons.Config.ini and is also the
+# resolves to user_data/<email>/Widgets/Pycons/Pycons.Config.ini and is also the
 # target the cross-account copy API writes into.
 _PYCONS_ACCOUNT_CONFIG_NAME = "Widgets/Pycons/Pycons.Config.ini"
 
@@ -1880,7 +1880,7 @@ try:
         ini_handler.save(config)
 
     # The shared Pycons profile library now lives in ONE global JsonFactory document
-    # (json/Global/Widgets/Pycons/Profiles.json). Global scope already takes a
+    # (user_data/global/Widgets/Pycons/Profiles.json). Global scope already takes a
     # cross-process lock + journal-merge on every write, so the old hand-rolled O_EXCL
     # lock file, the directory-of-.ini-files layout, and the root-scope Settings bypass
     # are all gone. Each profile is a subtree at ``profiles/<profile_id>``.
@@ -5224,13 +5224,6 @@ try:
         new_path = _resolve_account_ini_path(account_email, migrate_legacy=True, log_migration=False)
         if _norm_path_lower(new_path) == _norm_path_lower(_ini_path_cache):
             return False
-
-        try:
-            parent_dir = os.path.dirname(str(new_path or ""))
-            if parent_dir:
-                os.makedirs(parent_dir, exist_ok=True)
-        except Exception:
-            pass
 
         _ini_path_cache = new_path
         _ini_handler_cache = _SettingsBackedIni(_PYCONS_ACCOUNT_CONFIG_NAME, "account")

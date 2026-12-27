@@ -143,10 +143,10 @@ The persistence policy is a project hard rule:
   account/global isolation, native locking, autosave, and the Python/native
   persistence contract. These guarantees are the reason feature code must
   use the classes directly.
-- Account-scoped INI documents remain under `settings/<email>/<name>` and
-  global INI documents under `settings/Global/<name>`. Account-scoped JSON
-  documents remain under `json/<email>/<name>` and global JSON documents under
-  `json/Global/<name>`. JSON has no root scope; the only project-root
+- Account-scoped INI documents remain under `user_data/<email>/<name>` and
+  global INI documents under `user_data/global/<name>`. Account-scoped JSON
+  documents remain under `user_data/<email>/<name>` and global JSON documents under
+  `user_data/global/<name>`. JSON has no root scope; the only project-root
   exception is `Py4GW.ini` through `Settings.py4gw_ini()`.
 - Both are self-persisting singletons keyed by `(name, scope)`. Valid scopes
   are `account` and `global`; there is no `root` scope.

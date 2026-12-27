@@ -32,9 +32,9 @@ Writing a leaf creates the intermediate objects along the path automatically. An
 
 Scopes (where the file lives, and when it binds)
 ------------------------------------------------
-- ``"account"`` (default) -> ``json/<email>/<name>``. **Per-account** preferences. Staged in memory
+- ``"account"`` (default) -> ``user_data/<email>/<name>``. **Per-account** preferences. Staged in memory
   until the account anchor (the logged-in email) resolves, then binds automatically.
-- ``"global"``  -> ``json/Global/<name>``. **Shared across every account/client** on the machine.
+- ``"global"``  -> ``user_data/global/<name>``. **Shared across every account/client** on the machine.
   Binds immediately. Because multiple clients (multibox) share the file, Global saves take a
   **cross-process lock** and merge a per-document write journal onto the current on-disk tree, so
   two accounts writing different paths both survive (only same-path writes race, last-writer-wins).
@@ -315,7 +315,7 @@ class JsonFactory:
     # ------------------------------------------------------------------
     # Cross-account copy (this document -> another account's file on disk).
     #
-    # Copies from THIS account's document into json/<target_email>/<name>.
+    # Copies from THIS account's document into user_data/<target_email>/<name>.
     # Overlay is a deep merge (RFC 7396 merge-patch): source paths win, other
     # target paths are left untouched, an explicit ``None`` deletes. This is a
     # disk write on the target's file (taken under the cross-process lock); the

@@ -21,8 +21,6 @@ MODULE_NAME = "Style Manager"
 
 script_directory = os.path.dirname(os.path.abspath(__file__))
 root_directory = PySystem.Console.get_projects_path()
-ini_file_location = os.path.join(
-    root_directory, "Widgets/Config/Style Manager.ini")
 ini_handler = Settings("Widgets/Config/Style Manager.ini", "global")
 
 

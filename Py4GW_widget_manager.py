@@ -53,9 +53,6 @@ def _bootstrap_once() -> None:
     if INI_KEY:
         return
     try:
-        if not os.path.exists(INI_PATH):
-            os.makedirs(INI_PATH, exist_ok=True)
-
         cfg = Settings(f"{INI_PATH}/{INI_FILENAME}", "account")
         key = cfg.name
         if not key:

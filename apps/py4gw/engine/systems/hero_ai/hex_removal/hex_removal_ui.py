@@ -439,7 +439,7 @@ def _draw_info_section() -> None:
 
     PyImGui.dummy((0, 10))
     PyImGui.text_colored(
-        "Config file lives at: Settings/<account-email>/HeroAI/Hex removal/"
+        "Config file lives at: apps/py4gw/user_data/<account-email>/HeroAI/Hex removal/"
         "<character-name>/hex_removal_config.json",
         (0.7, 0.7, 0.7, 1.0),
     )
