@@ -1,6 +1,5 @@
 import math
 import time
-from pathlib import Path
 
 import PyImGui
 
@@ -29,7 +28,6 @@ SPAM_APPROACH_PATH = [(-8016.0, 14428.0), SPAM_SPOT_COORD]
 SPAM_SPOT_REPOSITION_RADIUS = 1500.0
 MOVE_TOLERANCE = 175.0
 SETTINGS_SECTION = "Kamadan Trade Spammer"
-SETTINGS_PATH = Path(__file__).with_suffix(".ini")
 
 
 class SpammerSettings:
