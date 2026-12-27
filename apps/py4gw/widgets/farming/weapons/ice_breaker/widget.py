@@ -34,7 +34,7 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(7589, -45014)], map_id=26, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/The Ice Breaker.png",
+    icon="apps/py4gw/widgets/farming/weapons/ice_breaker/icon.png",
     manage_inventory=False,
     loot_ms=8000,
 )

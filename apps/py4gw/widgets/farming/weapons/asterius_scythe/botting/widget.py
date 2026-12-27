@@ -19,7 +19,7 @@ farm = MultiboxFarm(
                 (-15445, -4605),
         ],
     )],
-    icon="apps/py4gw/engine/basics/assets/textures/Bots/asterius_scythe.png",
+    icon="apps/py4gw/widgets/farming/weapons/asterius_scythe/botting/asterius_scythe.png",
     hard_mode=True,
     manage_inventory=False,
     boss_model_id=6509,

@@ -5,7 +5,7 @@ A dungeon bot is a list of steps plus one ``MultiboxDungeonRun``::
     run = MultiboxDungeonRun(
         name="Bogroot Growths BT",
         settings=Settings("Widgets/.../Bogroot_Growths_BT.ini", "global"),
-        icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Frog Scepter.png",
+        icon="apps/py4gw/widgets/endgame/dungeons/bogroot_growths/_shared/frog_scepter.png",
         dungeon_maps=(LEVEL_1, LEVEL_2),
         drops=(TrackedDrop("Froggy", 1953, 1974),),
         go_to_merchant=lambda key: return_all_accounts(TOWN, "Gadd's Encampment", (SWAMP, LEVEL_1, LEVEL_2), key),

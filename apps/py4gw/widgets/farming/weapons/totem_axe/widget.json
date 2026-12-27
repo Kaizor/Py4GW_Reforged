@@ -19,7 +19,7 @@
       "Developed by Apo"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Totem Axe.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Axe/Totem Axe.py"
   ]

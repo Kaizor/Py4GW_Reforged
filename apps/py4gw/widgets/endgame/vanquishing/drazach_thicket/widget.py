@@ -9,7 +9,7 @@ from py4gw.engine.game.Map import Map
 from py4gw.widgets.endgame.vanquishing._shared.multibox_vanquish import HOUSE_ZU_HELTZER
 from py4gw.widgets.endgame.vanquishing._shared.multibox_vanquish import MultiboxVanquish
 
-TEXTURE = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "hearts_of_the_north", "VQ_Helmet.png")
+TEXTURE = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/endgame/vanquishing/_shared/vq_helmet.png")
 THE_ETERNAL_GROVE = 222
 DRAZACH_THICKET = 195
 KURZICK_PRIEST = (-5592.00, -16263.00)

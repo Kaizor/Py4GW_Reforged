@@ -18,7 +18,7 @@
       "Developed by Apo"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Py4GW.png",
+  "icon": "apps/py4gw/widgets/system/_shared/py4gw.png",
   "replaces": [
     "Coding/Py4GW_DEMO.py"
   ]

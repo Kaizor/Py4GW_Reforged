@@ -19,7 +19,7 @@
       "Developed by Zilvereyes"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Survival Title Helper.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Enhancements/Survival Title Helper.py"
   ]

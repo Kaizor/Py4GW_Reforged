@@ -37,7 +37,7 @@ class EnemyTrackerConfig:
     MAIN_INI_KEY: str = ""
     FLOATING_INI_KEY: str = ""
     INI_INIT: bool = False
-    ICON_PATH: str = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "branding", "crossed swords.png")
+    ICON_PATH: str = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/system/enemy_tracker/crossed_swords.png")
     DEFAULT_NAME_LANGUAGE: str = "en"
     NAME_LANGUAGE_CODES: ClassVar[dict[int, str]] = {
         0: "en",

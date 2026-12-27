@@ -13,7 +13,7 @@
       "Does not visit a merchant or restock consumables. Bring your own supplies."
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Vaettir.png",
+  "icon": "icon.png",
   "tags": [
     "Vaettir",
     "Farm",

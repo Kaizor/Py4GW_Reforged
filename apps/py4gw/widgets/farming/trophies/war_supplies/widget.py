@@ -2364,10 +2364,10 @@ def _draw_hotn_window(icon_path: str) -> None:
 def main():
     try:
         projects_path = PySystem.Console.get_projects_path()
-        full_path = projects_path + "\\apps\\py4gw\\engine\\basics\\assets\\textures\\hearts_of_the_north\\"
+        full_path = projects_path + "\\apps\\py4gw\\widgets\\farming\\trophies\\war_supplies\\"
 
         bot.Update()
-        _draw_hotn_window(full_path + "Keiran_art.png")
+        _draw_hotn_window(full_path + "keiran_art.png")
 
     except Exception as e:
         PySystem.Console.Log(bot.config.bot_name, f"Error: {str(e)}", PySystem.Console.MessageType.Error)

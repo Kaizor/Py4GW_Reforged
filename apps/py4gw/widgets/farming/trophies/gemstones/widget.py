@@ -36,7 +36,7 @@ from py4gw.engine.systems.accounts.multiboxing_enums import SharedCommandType
 from py4gw.engine.systems.global_cache import GLOBAL_CACHE
 from py4gw.engine.systems.system_settings.name_obfuscation import get_controller as get_name_obfuscation_controller
 
-TEXTURE = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "Module_Icons", "doa.png")
+TEXTURE = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/farming/trophies/gemstones/icon.png")
 
 MODULE_NAME = "Farm Gemstones Redux"
 GATE_OF_ANGUISH_OUTPOST = outpost_name_to_id["Gate of Anguish"]

@@ -480,7 +480,7 @@ filter_header_steps = True
 
 
 def _draw_texture():
-    draw_leveler_art("Nightfall_leveler-art.png", (3, 5, 9))
+    draw_leveler_art("apps/py4gw/widgets/campaigns/nightfall/_shared/nightfall_leveler_art.png", (3, 5, 9))
         
 def _draw_settings(bot: Botting) -> None:
     bot.UI.draw_restock_options(birthday_cupcake="Birthday Cupcake", honeycomb="Honeycomb", war_supplies="War Supplies")

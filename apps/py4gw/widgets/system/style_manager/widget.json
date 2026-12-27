@@ -17,7 +17,7 @@
       "Developed by frenkey"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/StyleManager.png",
+  "icon": "icon.png",
   "replaces": [
     "System/Style Manager.py"
   ]

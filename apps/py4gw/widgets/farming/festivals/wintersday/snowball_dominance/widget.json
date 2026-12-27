@@ -11,7 +11,7 @@
       "Developed by DasWoobert"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Snowball.jpg",
+  "icon": "icon.jpg",
   "replaces": [
     "Automation/Bots/Events/Winter/snowball_dominance.py"
   ]

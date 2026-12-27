@@ -105,7 +105,7 @@ class EyeOfTheNorthStory:
     def main(self) -> None:
         tree = self.tree()
         tree.tick()
-        icon = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/engine/basics/assets/textures/Module_Icons/eotn.png")
+        icon = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/campaigns/eye_of_the_north/story/_shared/eotn.png")
         tree.UI.draw_window(icon_path=icon, main_child_dimensions=(500, 350))
 
     def aggressive(self) -> BehaviorTree:

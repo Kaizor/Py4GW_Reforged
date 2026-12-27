@@ -79,7 +79,7 @@ SUPPORTED_MAP_NPC_SELECTORS: dict[int, dict[str, str]] = {
     491: {"merchant": "LOKAI_MERCHANT", "materials": "GUUL_MATERIAL_TRADER", "rare_materials": "NEHGOYO_RARE_MATERIAL_TRADER"},
 }
 MODULE_NAME = "Merchant Rules"
-MODULE_ICON = "apps\\py4gw\\engine\\basics\\assets\\textures\\Module_Icons\\MerchantRules.png"
+MODULE_ICON = "apps\\py4gw\\widgets\\items\\trading\\merchant_rules\\icon.png"
 FLOATING_UI_INI_PATH = "Widgets/Guild Wars/Items & Loot/MerchantRules"
 FLOATING_UI_INI_FILENAME = "MerchantRulesFloating.ini"
 FLOATING_ICON_WINDOW_ID = "##merchant_rules_floating_icon_button"

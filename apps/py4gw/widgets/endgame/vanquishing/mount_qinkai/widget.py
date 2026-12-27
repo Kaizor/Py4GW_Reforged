@@ -28,7 +28,7 @@ from py4gw.widgets.character.titles._shared.title_farm import TitleFarm
 from py4gw.widgets.character.titles._shared.title_farm import bot_settings
 
 SECTION = "MountQinkaiSettings"
-ICON = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "hearts_of_the_north", "VQ_Helmet.png")
+ICON = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/endgame/vanquishing/_shared/vq_helmet.png")
 MOUNT_QINKAI_OUTPOST = 389
 CAVALON = 193
 LUXON_PRIEST = (-8394, -9801)

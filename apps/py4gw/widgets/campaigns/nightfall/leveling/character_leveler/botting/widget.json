@@ -14,7 +14,7 @@
       "Developed by Wick aka Divinus and Kendor"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Leveler - Nightfall.png",
+  "icon": "apps/py4gw/widgets/campaigns/nightfall/leveling/character_leveler/_shared/leveler_nightfall.png",
   "replaces": [
     "Automation/Bots/Levelers/Nightfall/Nightfall_leveler.py"
   ]

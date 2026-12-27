@@ -27,7 +27,7 @@ from py4gw.engine.bot_building.modular.ui_scope import table_scope
 from py4gw.engine.bot_building.modular.widget_runtime import guarded_widget_main
 
 MODULE_NAME = "Modular Tester"
-MODULE_ICON = "apps/py4gw/engine/basics/assets/textures/Module_Icons/Route Planner.png"
+MODULE_ICON = "apps/py4gw/widgets/system/developer/_shared/route_planner.png"
 
 ACCENT = (0.30, 0.78, 0.86, 1.0)
 GOOD = (0.42, 0.88, 0.55, 1.0)

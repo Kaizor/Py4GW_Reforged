@@ -18,7 +18,7 @@
       "BT conversion for the widget system by Kendor"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Leveler - Killroy Stoneskin.png",
+  "icon": "apps/py4gw/widgets/campaigns/eye_of_the_north/minigames/punch_out_extravaganza/_shared/leveler_killroy_stoneskin.png",
   "tags": [
     "automation",
     "leveling",

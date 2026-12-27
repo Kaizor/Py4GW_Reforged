@@ -13,7 +13,7 @@
       "Built-in log tail viewer."
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Template.png",
+  "icon": "apps/py4gw/widgets/system/developer/_shared/template.png",
   "replaces": [
     "Coding/Tools/Script Runner.py"
   ]

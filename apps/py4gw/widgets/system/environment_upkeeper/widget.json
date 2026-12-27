@@ -20,7 +20,7 @@
       "Developed by Apo"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Environment Upkeeper.png",
+  "icon": "apps/py4gw/widgets/system/_shared/environment_upkeeper.png",
   "replaces": [
     "System/Environment Upkeeper.py"
   ]

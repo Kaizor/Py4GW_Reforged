@@ -20,7 +20,7 @@
       "Adapted for Py4GW widget system by Kendor"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/elite_skills_capture.png",
+  "icon": "apps/py4gw/widgets/character/skills/elite_capture/_shared/elite_skills_capture.png",
   "tags": [
     "automation",
     "skills",

@@ -11,7 +11,7 @@
       "Developed by TH3KUM1KO"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Legendary Guardian.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Missions/Legendary Guardian.py"
   ]

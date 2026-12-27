@@ -12,7 +12,7 @@
       "Contributors: Mark, Greg-76"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/CoF Bone Farmer.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Materials/Bones/cof_bone_farmer.py"
   ]

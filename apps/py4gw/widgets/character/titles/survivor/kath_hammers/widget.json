@@ -11,7 +11,7 @@
       "Developed by yellya"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Survivor Title - Kath Hammers.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Miscellaneous/kath_hammers.py"
   ]

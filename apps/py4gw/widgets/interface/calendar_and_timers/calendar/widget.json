@@ -19,7 +19,7 @@
       "Developed by Apo"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Calendar.png",
+  "icon": "icon.png",
   "replaces": [
     "Guild Wars/Calendar.py"
   ]

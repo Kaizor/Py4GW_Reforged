@@ -4,7 +4,7 @@
         "Sadi's Benediction Farm",
         item="Staves", item_model_id=19419,
         outpost=428, exit=(-3, 12656), map_id=399, path=[(-6079, 4930), (-7671, -3974)],
-        icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Sadi's_Benediction.png",
+        icon="apps/py4gw/widgets/farming/weapons/sadis_benediction/icon.png",
         credits=["Developed by ..."],
     )
     main = farm.main

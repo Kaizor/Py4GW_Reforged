@@ -125,14 +125,15 @@ def destroy_starter_items(
         yield from Routines.Yield.Items.DestroyItem(model_id)
 
 
-def draw_leveler_art(file_name: str, last_levels: tuple[int, int, int], width: float = 96.0) -> None:
-    """Draw the quarter of the picture that matches the character's level. `last_levels` ends the first three."""
+def draw_leveler_art(picture: str, last_levels: tuple[int, int, int], width: float = 96.0) -> None:
+    """Draw the quarter of the picture (a path from the repository root) that matches the character's level.
+
+    `last_levels` ends the first three.
+    """
     level = Agent.GetLevel(Player.GetAgentID())
     quarter = sum(level > last for last in last_levels) / 4
     ImGui.DrawTextureExtended(
-        texture_path=os.path.join(
-            PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "hearts_of_the_north", file_name
-        ),
+        texture_path=os.path.join(PySystem.Console.get_projects_path(), picture),
         size=(width, width),
         uv0=(quarter, 0.0),
         uv1=(quarter + 0.25, 1.0),

@@ -21,7 +21,7 @@
       "Built on Py4GW and the BottingTree framework by Apo and contributors."
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Voltaicspear.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Voltaic Spear BT.py"
   ]

@@ -6,7 +6,7 @@
     "sch0l0ka"
   ],
   "description": "Resurrect your party by itself during the Dhuum fight, for multibox parties.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Underworld.png",
+  "icon": "apps/py4gw/widgets/endgame/elite_areas/underworld/_shared/underworld.png",
   "replaces": [
     "Automation/Enhancements/Dhuum Helper.py"
   ]

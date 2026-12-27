@@ -7,7 +7,7 @@ from py4gw.engine.game.Player import Player
 from py4gw.widgets.endgame.vanquishing._shared.multibox_vanquish import HOUSE_ZU_HELTZER
 from py4gw.widgets.endgame.vanquishing._shared.multibox_vanquish import MultiboxVanquish
 
-TEXTURE = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "hearts_of_the_north", "VQ_Helmet.png")
+TEXTURE = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/endgame/vanquishing/_shared/vq_helmet.png")
 UNWAKING_WATERS = 298
 MOROSTAV_TRAIL = 205
 

@@ -11,7 +11,7 @@ from py4gw.engine.systems.global_cache import GLOBAL_CACHE
 from py4gw.widgets.character.skills._shared.skill_data import SkillData
 
 MODULE_NAME = "Skill Atlas"
-TEXTURE_FOLDER = "apps\\py4gw\\engine\\basics\\assets\\textures\\Game UI\\Skill Description\\"
+TEXTURE_FOLDER = "apps\\py4gw\\widgets\\character\\skills\\_shared\\skill_description\\"
 PROFESSION_TEXTURE_FOLDER = "apps\\py4gw\\engine\\basics\\assets\\textures\\Profession_Icons\\"
 
 

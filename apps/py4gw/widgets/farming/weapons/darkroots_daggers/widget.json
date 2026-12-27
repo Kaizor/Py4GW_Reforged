@@ -16,7 +16,7 @@
       "Contributors: Wick-Divinus, XLeek"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Darkroot's Daggers.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Dagger/Darkroot.py"
   ]

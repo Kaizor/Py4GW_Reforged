@@ -180,7 +180,7 @@ def _file_browser_row() -> None:
     # show_file_dialog stops being called), the popup can orphan and corrupt popups in OTHER widgets
     # (e.g. the travel widget). A debug tool must never leak global ImGui state, so we use the plain
     # path field below instead. (No open_popup anywhere in the demo now.)
-    ui.text_muted("Type or paste a texture path below (e.g. apps/py4gw/engine/basics/assets/textures/Module_Icons/Py4GW.png).")
+    ui.text_muted("Type or paste a texture path below (e.g. apps/py4gw/widgets/system/_shared/py4gw.png).")
 
 
 # ---------------------------------------------------------------------------

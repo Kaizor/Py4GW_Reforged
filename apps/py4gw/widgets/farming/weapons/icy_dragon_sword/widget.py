@@ -61,7 +61,7 @@ farm = MultiboxFarm(
         Leg(exit=[(-9916, 19020)], map_id=92, path=TASCAS_DEMISE_ROUTE),
         Leg(exit=[(7924.16, 29574.07)], map_id=96, path=MINERAL_SPRINGS_ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Icy Dragon Sword.png",
+    icon="apps/py4gw/widgets/farming/weapons/icy_dragon_sword/icon.png",
     manage_inventory=False,
     loot_ms=8000,
 )

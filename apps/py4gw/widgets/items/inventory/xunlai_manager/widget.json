@@ -6,7 +6,7 @@
     "sch0l0ka"
   ],
   "description": "Browse and sort the Xunlai storage.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/TeamInventoryViewer.png",
+  "icon": "icon.png",
   "replaces": [
     "Guild Wars/Items & Loot/Xunlaimanager.py"
   ]

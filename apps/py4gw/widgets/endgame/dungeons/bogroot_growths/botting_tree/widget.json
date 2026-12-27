@@ -21,7 +21,7 @@
       "Script by Sky (Oo SKY oO)."
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Frog Scepter.png",
+  "icon": "apps/py4gw/widgets/endgame/dungeons/bogroot_growths/_shared/frog_scepter.png",
   "replaces": [
     "Automation/Bots/Missions/Dungeons/Bogroot Growths BT.py"
   ]

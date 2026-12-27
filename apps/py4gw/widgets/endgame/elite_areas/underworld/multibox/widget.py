@@ -73,7 +73,7 @@ class BehaviorState:
 
 # ── Module identity ──────────────────────────────────────────────────────────
 # Model ID 3078 = Dhuum ghost buff NPC (informational reference)
-MODULE_ICON = "apps/py4gw/engine/basics/assets/textures/Module_Icons/Underworld.png"
+MODULE_ICON = "apps/py4gw/widgets/endgame/elite_areas/underworld/_shared/underworld.png"
 BOT_NAME    = "Underworld"
 
 # ── Persistent configuration (INI file) ──────────────────────────────────────

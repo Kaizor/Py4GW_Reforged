@@ -154,7 +154,7 @@ _current_l3_time:  float = 0.0
 _bds_pre_snapshot: dict[int, int] = {}  # model_id -> count before chest open
 _gb_pre_snapshot:  int            = 0   # GB count before chest open
 
-_BDS_ICON_PATH = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "Module_Icons", "BDS.png")
+_BDS_ICON_PATH = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/endgame/dungeons/shards_of_orr/_shared/bds.png")
 
 # ==================== BOT SETUP ====================
 TEXTURE = _BDS_ICON_PATH

@@ -1,4 +1,5 @@
 """Every path into the repository that the code builds must exist, also when it is built with os.path.join.
+Pictures that only widgets use must be with the widgets.
 
     python -m unittest discover -s dev/tests
 """
@@ -6,6 +7,7 @@
 from __future__ import annotations
 
 import ast
+import json
 import re
 import unittest
 from collections.abc import Iterator
@@ -16,6 +18,10 @@ SOURCES = ("apps/py4gw", "apps/bridge")
 # Old places too, so that a path left behind is reported.
 TOP_FOLDERS = ("apps", "Plugins", "Gameplay", "Py4GWCoreLib", "Assets", "Sources")
 KNOWN = re.compile(rf"(?:{'|'.join(TOP_FOLDERS)})(?:/[^/]+)+/?")
+WIDGETS = "apps/py4gw/widgets/"
+TEXTURES = "apps/py4gw/engine/basics/assets/textures/"
+# Complete sets of game pictures, and the Py4GW logo. Widgets may use these from the engine.
+FOR_EVERYONE = tuple(TEXTURES + name for name in ("Consumables/", "Item Models/", "Profession_Icons/", "Skill_Icons/", "Reforged_Icon.png"))
 
 
 def literal_paths(tree: ast.AST) -> Iterator[tuple[int, str]]:
@@ -60,6 +66,26 @@ class PathTests(unittest.TestCase):
                     if KNOWN.fullmatch(path) and not (ROOT / path).exists():
                         missing.append(f"{file.relative_to(ROOT).as_posix()}:{line}: {path}")
         self.assertEqual(sorted(set(missing)), [])
+
+    def test_pictures_of_widgets_are_with_the_widgets(self) -> None:
+        self.maxDiff = None
+        users: dict[str, set[str]] = {}
+        for source in SOURCES:
+            for file in (ROOT / source).rglob("*.py"):
+                for _, text in literal_paths(ast.parse(file.read_text(encoding="utf-8-sig"))):
+                    path = text.replace("\\", "/").lstrip("/")
+                    if path.startswith(TEXTURES) and (ROOT / path).is_file():
+                        users.setdefault(path, set()).add(file.relative_to(ROOT).as_posix())
+        for file in (ROOT / WIDGETS).rglob("widget.json"):
+            icon = json.loads(file.read_text(encoding="utf-8-sig")).get("icon", "")
+            if icon.startswith(TEXTURES):
+                users.setdefault(icon, set()).add(file.relative_to(ROOT).as_posix())
+        misplaced = {
+            path: sorted(files)
+            for path, files in users.items()
+            if not path.startswith(FOR_EVERYONE) and all(file.startswith(WIDGETS) for file in files)
+        }
+        self.assertEqual(misplaced, {}, "Move these to the widget's folder, or to the nearest _shared folder")
 
 
 if __name__ == "__main__":

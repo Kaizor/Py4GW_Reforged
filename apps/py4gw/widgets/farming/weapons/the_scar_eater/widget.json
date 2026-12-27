@@ -19,7 +19,7 @@
       "Developed by LeZgw"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/The Scar Eater.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Staff/The Scar Eater.py"
   ]

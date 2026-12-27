@@ -19,7 +19,7 @@
       "Contributors: frenkey"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Shared Memory.png",
+  "icon": "icon.png",
   "replaces": [
     "Coding/Debug/Py4GW/SharedMem Monitor.py"
   ]

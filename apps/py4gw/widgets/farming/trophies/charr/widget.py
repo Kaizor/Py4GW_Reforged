@@ -42,7 +42,7 @@ farm = MultiboxFarm(
     "Chaar farm 4man",
     outpost=779,
     legs=[Leg(exit=[(-13542, 961)], map_id=147, path=ROUTE, on_arrival=use_imp_stone)],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Presearing Charr Farmer.png",
+    icon="apps/py4gw/widgets/farming/trophies/charr/icon.png",
     manage_inventory=False,
     loot_ms=8000,
 )

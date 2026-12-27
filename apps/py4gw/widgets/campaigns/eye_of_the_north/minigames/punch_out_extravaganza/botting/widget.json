@@ -6,7 +6,7 @@
     "apoguita"
   ],
   "description": "Play Kilroy Stonekin's Punch-Out Extravaganza over and over with brass knuckles, for experience.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Leveler - Killroy Stoneskin.png",
+  "icon": "apps/py4gw/widgets/campaigns/eye_of_the_north/minigames/punch_out_extravaganza/_shared/leveler_killroy_stoneskin.png",
   "replaces": [
     "Automation/Bots/Levelers/KillroyStoneskin/Kilroy Stonekins Punch-Out Extravaganza.py"
   ]

@@ -20,7 +20,7 @@
       "Contributors: Sloppynacho"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Isolation.png",
+  "icon": "icon.png",
   "replaces": [
     "Coding/Debug/Py4GW/SharedMem Isolation Manager.py"
   ]

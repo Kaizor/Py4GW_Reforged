@@ -6,7 +6,7 @@
     "sch0l0ka"
   ],
   "description": "Clear the Underworld with a multibox party. You choose the quests.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Underworld.png",
+  "icon": "apps/py4gw/widgets/endgame/elite_areas/underworld/_shared/underworld.png",
   "replaces": [
     "Automation/Bots/Missions/Core/Underworld.py"
   ]

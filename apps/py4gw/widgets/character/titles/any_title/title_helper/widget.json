@@ -18,7 +18,7 @@
       "Developed by aC"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/TitleHelper.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Helpers/TitleHelper.py"
   ]

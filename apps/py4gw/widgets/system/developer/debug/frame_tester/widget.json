@@ -18,7 +18,7 @@
       "Developed by Apo"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Frame Tester.png",
+  "icon": "apps/py4gw/widgets/system/developer/debug/_shared/frame_tester.png",
   "replaces": [
     "Coding/Debug/Guild Wars/Frame_Tester.py",
     "raw_frame_tester",

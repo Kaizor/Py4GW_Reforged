@@ -6,7 +6,7 @@ from py4gw.engine.bot_building.botting.Botting import BottingClass as Botting
 from py4gw.widgets.endgame.vanquishing._shared.multibox_vanquish import HOUSE_ZU_HELTZER
 from py4gw.widgets.endgame.vanquishing._shared.multibox_vanquish import MultiboxVanquish
 
-TEXTURE = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "hearts_of_the_north", "VQ_Helmet.png")
+TEXTURE = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/endgame/vanquishing/_shared/vq_helmet.png")
 FERNDALE = 210
 KURZICK_PRIEST = (-12909.00, 15616.00)
 

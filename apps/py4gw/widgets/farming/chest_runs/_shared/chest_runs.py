@@ -45,7 +45,7 @@ Coroutine = Generator[Any, Any, None]
 IDENTIFICATION_KIT = 5899
 KITS_TO_CARRY = 2
 FREE_SLOTS_NEEDED = 5
-ICON = "apps/py4gw/engine/basics/assets/textures/Module_Icons/YAVB 2.0 mascot.png"
+ICON = "apps/py4gw/widgets/farming/_shared/yavb_2_0_mascot.png"
 
 
 def _unidentified_items(rarities: Sequence[str]) -> list[int]:

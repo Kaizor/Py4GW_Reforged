@@ -6,7 +6,7 @@
     "Alice"
   ],
   "description": "Automatically pops a miniature pet from your inventory as you load a new map.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Pet Helper.png",
+  "icon": "icon.png",
   "replaces": [
     "Guild Wars/MiniHelper.py"
   ]

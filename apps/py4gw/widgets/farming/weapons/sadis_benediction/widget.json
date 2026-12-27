@@ -19,7 +19,7 @@
       "Normal Mode (better green drop rates)"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Sadi's_Benediction.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Staff/Sadi's Benediction BT.py"
   ]

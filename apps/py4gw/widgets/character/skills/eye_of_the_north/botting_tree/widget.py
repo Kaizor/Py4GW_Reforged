@@ -39,8 +39,8 @@ BOT_NAME = "Skills Unlocker BT"
 MODULE_NAME = BOT_NAME
 
 
-TEXTURE = os.path.join(PySystem.Console.get_projects_path(), 'apps', 'py4gw', 'engine', 'basics', 'assets', 'textures', 'Module_Icons',  "eotn_skill.png")
-ICONS_PATH = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "Eotn_Skill_Quests")
+TEXTURE = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/character/skills/eye_of_the_north/_shared/eotn_skill.png")
+ICONS_PATH = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/character/skills/eye_of_the_north/_shared/quest_icons")
 MAP_TIMEOUT_MS = 190_000
 
 

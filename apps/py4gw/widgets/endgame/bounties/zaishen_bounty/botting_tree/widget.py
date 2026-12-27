@@ -53,7 +53,7 @@ INI_FILENAME = 'ZaishenBounty_BT.ini'
 BOUNTY_PACKAGE = 'py4gw.widgets.endgame.bounties._shared.routes'
 TEXTURE = os.path.join(
     PySystem.Console.get_projects_path(),
-    'apps', 'py4gw', 'engine', 'basics', 'assets', 'textures', 'Module_Icons', 'ZaishenBounty.png',
+    'apps/py4gw/widgets/endgame/bounties/zaishen_bounty/_shared/zaishen_bounty.png',
 )
 
 # Bounty staging: Embark Beach is where the Zaishen signposts live. In an outpost

@@ -19,7 +19,7 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(18046, 1734)], map_id=128, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/The Scar Eater.png",
+    icon="apps/py4gw/widgets/farming/weapons/the_scar_eater/icon.png",
     manage_inventory=False,
     loot_ms=8000,
 )

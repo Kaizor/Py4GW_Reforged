@@ -6,7 +6,7 @@
     "sky51100"
   ],
   "description": "Vanquish a queue of areas, alone with heroes or with a multibox party.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/PyQuishAI.png",
+  "icon": "apps/py4gw/widgets/endgame/vanquishing/_shared/pyquishai.png",
   "tags": [
     "Bot",
     "Vanquish",

@@ -22,7 +22,7 @@
       "Sloppynacho, Wick-Divinus, LLYANL, Zilvereyes, valkogw"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/HeroAI.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Multiboxing/HeroAI.py"
   ]

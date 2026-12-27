@@ -20,6 +20,6 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(16429.57, 13491.29)], map_id=569, path=ROUTE, blessing=(14810.47, 13164.24)),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/The Mindsquall.png",
+    icon="apps/py4gw/widgets/farming/weapons/the_mindsquall/icon.png",
 )
 main = farm.main

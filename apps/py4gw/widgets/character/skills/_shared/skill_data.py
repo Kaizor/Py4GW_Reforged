@@ -23,7 +23,7 @@ from py4gw.engine.game_data.game_data_enums import SkillType
 from py4gw.engine.game_data.game_data_enums import WeaporReq
 from py4gw.engine.systems.global_cache import GLOBAL_CACHE
 
-TEXTURE_FOLDER = "apps\\py4gw\\engine\\basics\\assets\\textures\\Game UI\\Skill Description\\"
+TEXTURE_FOLDER = "apps\\py4gw\\widgets\\character\\skills\\_shared\\skill_description\\"
 
 table_start = (0.0, 0.0)
 table_end = (0.0, 0.0)

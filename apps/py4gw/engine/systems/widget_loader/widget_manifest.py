@@ -7,14 +7,14 @@
         "authors": ["Your name"],
         "description": "Vanquish Ferndale over and over with a multibox party.",
         "details": {"Requirements": ["House zu Heltzer outpost"]},
-        "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Vanquish - Ferndale.png"
+        "icon": "icon.png"
     }
 
 `id` never changes: saved settings, favorites and launch bar tiles use it. Everything after `description`
 is optional:
 
 - `details`: more for the tooltip, as headings with bullet points.
-- `icon`: a file in the widget's folder, or a path from the repository root.
+- `icon`: a picture in the widget's folder, or a path from the repository root for one in a `_shared` folder.
 - `tags` and `aliases`: more words to find the widget by.
 - `optional`: false for a widget that must keep running when the user pauses the others.
 - `replaces`: the old widget IDs (their path under `Widgets/`) that this widget takes over.

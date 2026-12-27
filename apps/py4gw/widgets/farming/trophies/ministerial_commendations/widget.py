@@ -34,7 +34,7 @@ from py4gw.widgets.campaigns.nightfall._shared.nightfall import KAINENG_CENTER
 
 TEXTURE = os.path.join(
     PySystem.Console.get_projects_path(),
-    "apps", "py4gw", "engine", "basics", "assets", "textures", "Module_Icons", "Ministerial Commendations BT.png",
+    "apps/py4gw/widgets/farming/trophies/ministerial_commendations/icon.png",
 )
 
 MODULE_NAME = 'Ministerial Commendations BT'

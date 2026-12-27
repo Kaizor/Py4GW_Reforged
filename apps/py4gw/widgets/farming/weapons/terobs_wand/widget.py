@@ -14,6 +14,6 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(-15417.69, 8852.38)], map_id=384, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Terob's Wand.png",
+    icon="apps/py4gw/widgets/farming/weapons/terobs_wand/icon.png",
 )
 main = farm.main

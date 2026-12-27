@@ -20,7 +20,7 @@
       "Contributors: Mark, frenkey, aC"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Messaging.png",
+  "icon": "icon.png",
   "replaces": [
     "System/Messaging.py"
   ]

@@ -18,6 +18,6 @@ farm = MultiboxFarm(
         Leg(exit=[(-419, 4024)], map_id=436, path=[]),
         Leg(exit=[(5316, 7722)], map_id=369, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Eye_of_Argon.png",
+    icon="apps/py4gw/widgets/farming/weapons/eye_of_argon/icon.png",
 )
 main = farm.main

@@ -21,7 +21,7 @@ farm = MultiboxItemFarm(
     ],
     boss="Asterius the Mighty",  # He walks a patrol, so he may not be there yet.
     boss_model_id=6509,
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Asterius' Scythe.png",
+    icon="apps/py4gw/widgets/farming/weapons/asterius_scythe/_shared/asterius_scythe.png",
     credits=["Developed by Mark", "BT conversion by Kendor"],
 )
 main = farm.main

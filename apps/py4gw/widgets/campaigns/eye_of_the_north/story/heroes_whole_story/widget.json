@@ -21,7 +21,7 @@
       "Built on Py4GW and the BottingTree framework by Apo and contributors."
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/eotn.png",
+  "icon": "apps/py4gw/widgets/campaigns/eye_of_the_north/story/_shared/eotn.png",
   "replaces": [
     "Automation/Bots/Levelers/Eotn storyline BT.py"
   ]

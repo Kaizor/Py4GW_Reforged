@@ -16,7 +16,7 @@
       "Developed with Py4GW"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Compass+.png",
+  "icon": "icon.png",
   "replaces": [
     "Guild Wars/Agent Follower.py"
   ]

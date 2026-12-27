@@ -6,7 +6,7 @@
     "Robin Verdingh"
   ],
   "description": "Recording helper for creating canonical modular JSON bot recipes. Records steps only; replay is intentionally handled by Modular Tester.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Route Planner.png",
+  "icon": "apps/py4gw/widgets/system/developer/_shared/route_planner.png",
   "tags": [
     "Automation",
     "modular_bot"

@@ -16,7 +16,7 @@
       "Designed for Normal Mode (NM) for faster and easy run, but can be change editing True or False in the code."
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Wingstorm.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Wand/Wingstorm.py"
   ]

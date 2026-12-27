@@ -16,7 +16,7 @@
       "Contributors: Kendor"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Hanaku's Focus.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Focus/Focus of Hanaku.py"
   ]

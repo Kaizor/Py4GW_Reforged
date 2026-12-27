@@ -2494,7 +2494,7 @@ filter_header_steps = True
 
 
 def _draw_texture():
-    draw_leveler_art("factions_leveler_art.png", (5, 8, 9))
+    draw_leveler_art("apps/py4gw/widgets/campaigns/factions/leveling/character_leveler/factions_leveler_art.png", (5, 8, 9))
 
 
 def _draw_settings(bot: Botting) -> None:

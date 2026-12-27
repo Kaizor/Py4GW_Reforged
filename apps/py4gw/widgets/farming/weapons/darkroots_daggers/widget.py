@@ -14,6 +14,6 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(-4494.75, 4760)], map_id=209, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Darkroot's Daggers.png",
+    icon="apps/py4gw/widgets/farming/weapons/darkroots_daggers/icon.png",
 )
 main = farm.main

@@ -19,7 +19,7 @@
       "Contributors: frenkey, Torx"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Action Queue.png",
+  "icon": "icon.png",
   "replaces": [
     "Coding/Debug/Py4GW/Action Queue Monitor.py"
   ]

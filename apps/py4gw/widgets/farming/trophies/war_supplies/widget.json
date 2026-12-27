@@ -6,7 +6,7 @@
     "NotNobu"
   ],
   "description": "Farm War Supplies by playing the Keiran Thackeray missions over and over.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Keiran Farm.png",
+  "icon": "icon.png",
   "tags": [
     "War",
     "Supply",

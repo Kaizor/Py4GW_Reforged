@@ -6,7 +6,7 @@
     "Wick-Divinus"
   ],
   "description": "Take a new Factions character from Shing Jea through the first quests to earn a Proof of Legend.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Leveler - Factions.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Trophies/Proof of Legend bot Faction edition.py"
   ]

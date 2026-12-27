@@ -19,7 +19,7 @@
       "Developed by Apo"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Research Code.png",
+  "icon": "icon.png",
   "replaces": [
     "Coding/Examples/Low Level/Scanner Test.py"
   ]

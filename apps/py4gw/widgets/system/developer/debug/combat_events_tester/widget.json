@@ -18,7 +18,7 @@
       "Developed by HamsterSerious"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Combat.png",
+  "icon": "icon.png",
   "replaces": [
     "Coding/Debug/Guild Wars/CombatEventsTester.py"
   ]

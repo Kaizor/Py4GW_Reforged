@@ -6,7 +6,7 @@
     "aC"
   ],
   "description": "Vanquish any area that has a route. Older version of PyQuishAI BT.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/PyQuishAI.png",
+  "icon": "apps/py4gw/widgets/endgame/vanquishing/_shared/pyquishai.png",
   "replaces": [
     "Automation/Bots/Vanquish/PyQuishAI.py"
   ]

@@ -13,7 +13,7 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(-13887, -7773)], map_id=205, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Kaolin Wand.png",
+    icon="apps/py4gw/widgets/farming/weapons/kaolin_wand/icon.png",
     manage_inventory=False,
     loot_ms=8000,
 )

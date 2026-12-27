@@ -18,7 +18,7 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(-16382, -13370)], map_id=472, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Exuro's Will.png",
+    icon="apps/py4gw/widgets/farming/weapons/exuros_will/icon.png",
     manage_inventory=False,
     loot_ms=8000,
 )

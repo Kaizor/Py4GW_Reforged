@@ -40,7 +40,7 @@ from py4gw.engine.systems.global_cache import GLOBAL_CACHE
 from py4gw.engine.systems.system_settings.loot_filters import LootFilters
 
 MODULE_NAME = "VAETTIR FARM BT"
-MODULE_ICON = "apps\\py4gw\\engine\\basics\\assets\\textures\\Module_Icons\\Vaettir.png"
+MODULE_ICON = "apps\\py4gw\\widgets\\farming\\mixed_loot\\vaettirs\\botting_tree\\icon.png"
 BOT_TEXTURE = os.path.join(PySystem.Console.get_projects_path(), MODULE_ICON)
 INI_PATH = "Widgets/Automation/Bots/Farmers"
 INI_FILENAME = "VAETTIR_FARM_BT.ini"

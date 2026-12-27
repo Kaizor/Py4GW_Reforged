@@ -592,7 +592,7 @@ base_path = PySystem.Console.get_projects_path()
 def main():
 
     bot.Update()
-    bot.UI.draw_window(icon_path=base_path + "\\apps\\py4gw\\engine\\basics\\assets\\textures\\Module_Icons\\YAVB 2.0 mascot.png")
+    bot.UI.draw_window(icon_path=base_path + "\\apps\\py4gw\\widgets\\farming\\_shared\\yavb_2_0_mascot.png")
 
 
 if __name__ == "__main__":

@@ -25,7 +25,7 @@
       "Uses main-branch merchant routines."
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/MerchantRules.png",
+  "icon": "icon.png",
   "replaces": [
     "Guild Wars/Items & Loot/MerchantRules.py"
   ]

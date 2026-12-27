@@ -14,7 +14,7 @@
       "Developed by Aura"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Eye_of_Argon.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Shield/Eye of Argon.py"
   ]

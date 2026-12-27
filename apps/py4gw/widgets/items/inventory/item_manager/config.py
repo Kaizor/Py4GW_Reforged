@@ -23,7 +23,7 @@ class Config:
         self.main_ini_key = ""
         self.floating_ini_key = ""
         
-        self.icon_path = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "Module_Icons", "item_manager.png")
+        self.icon_path = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/items/inventory/item_manager/icon.png")
         
         pass
     

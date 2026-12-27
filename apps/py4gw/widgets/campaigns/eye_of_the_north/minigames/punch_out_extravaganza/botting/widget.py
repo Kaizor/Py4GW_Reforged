@@ -115,7 +115,7 @@ def configure():
 def main():
     bot.Update()
     draw_window(bot)
-    path = os.path.join(PySystem.Console.get_projects_path(),"apps", "py4gw", "engine", "basics", "assets", "textures", "hearts_of_the_north", "Kilroy Stonekins Punch-Out Extravaganza-art.png")
+    path = os.path.join(PySystem.Console.get_projects_path(),"apps/py4gw/widgets/campaigns/eye_of_the_north/minigames/punch_out_extravaganza/botting/kilroy_stonekins_punch_out_extravaganza_art.png")
     bot.UI.draw_window(icon_path=path)
 
 if __name__ == "__main__":

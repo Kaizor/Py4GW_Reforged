@@ -15,7 +15,7 @@
       "Contributors: Wick-Divinus, XLeek"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Terob's Wand.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Wand/Terob.py"
   ]

@@ -18,7 +18,7 @@
       "Developed by Apo"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Color Picker.png",
+  "icon": "icon.png",
   "replaces": [
     "Coding/ImGui/Color Picker.py"
   ]

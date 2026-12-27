@@ -19,7 +19,7 @@
       "Developed by LeZgw"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Kepkhet's Refuge.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Staff/Kepkhet's Refuge.py"
   ]

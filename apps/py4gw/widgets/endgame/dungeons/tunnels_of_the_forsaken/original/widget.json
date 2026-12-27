@@ -6,7 +6,7 @@
     "Ian-Coghlan"
   ],
   "description": "Older version of Tunnels of the Forsaken BT: farm the Tunnels of the Forsaken with a multibox party.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Tunnels of the Forsaken.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Missions/Dungeons/Tunnels of the Forsaken.py"
   ]

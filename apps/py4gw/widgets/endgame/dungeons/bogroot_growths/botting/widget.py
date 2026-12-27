@@ -141,7 +141,7 @@ _current_l2_time:  float = 0.0
 _froggy_pre_snapshot: dict[int, int] = {}  # model_id -> count before chest open
 _gb_pre_snapshot:  int            = 0   # GB count before chest open
 
-_FROGGY_ICON_PATH = os.path.join(PySystem.Console.get_projects_path(), "apps", "py4gw", "engine", "basics", "assets", "textures", "Module_Icons", "Frog Scepter.png")
+_FROGGY_ICON_PATH = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/endgame/dungeons/bogroot_growths/_shared/frog_scepter.png")
 
 # ==================== BOT SETUP ====================
 TEXTURE = _FROGGY_ICON_PATH

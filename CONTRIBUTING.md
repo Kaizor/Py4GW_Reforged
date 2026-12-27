@@ -41,7 +41,7 @@ apps/py4gw/
     bot_building/   BottingTree, Botting, team/, supplies/, recipes; steps/ has move, fight, talk, wait
     systems/        HeroAI, inventory, accounts, System Settings, map overlay, widget loading
     game/           Agents, map, party, items, skills, quests; native/ has the DLL bindings and memory offsets
-    basics/         Timers, colours; storage/ saves settings, ui/ has window parts, assets/ has icons and fonts
+    basics/         Timers, colours; storage/ saves settings, ui/ has window parts, assets/ has fonts and shared pictures
     game_data/      Facts about the game: ids and names of maps, items, creatures, quests, titles
 apps/launcher/      Starts the game with Py4GW
 apps/bridge/        Lets other programs talk to the game

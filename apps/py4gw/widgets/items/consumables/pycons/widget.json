@@ -6,7 +6,7 @@
     "Icefox"
   ],
   "description": "Keep consets, food, alcohol, morale items and other consumables active, on one account or on the whole party.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Pycons.png",
+  "icon": "apps/py4gw/widgets/items/consumables/_shared/pycons.png",
   "replaces": [
     "Automation/Helpers/Pycons.py"
   ]

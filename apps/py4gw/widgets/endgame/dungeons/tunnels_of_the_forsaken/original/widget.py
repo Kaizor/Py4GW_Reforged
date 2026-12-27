@@ -28,7 +28,7 @@ from py4gw.engine.systems.global_cache import GLOBAL_CACHE
 MODULE_NAME = 'Tunnels of the Forsaken Farm'
 INI_PATH = 'Widgets/Automation/Bots/Missions/Dungeons/Tunnels of the Forsaken Farm'
 INI_FILENAME = 'Tunnels_of_the_Forsaken_Farm.ini'
-TEXTURE = os.path.join(PySystem.Console.get_projects_path(), 'apps', 'py4gw', 'engine', 'basics', 'assets', 'textures', 'Module_Icons', 'Tunnels of the Forsaken.png')
+TEXTURE = os.path.join(PySystem.Console.get_projects_path(), 'apps/py4gw/widgets/endgame/dungeons/tunnels_of_the_forsaken/original/icon.png')
 
 # ── Map IDs ──────────────────────────────────────────────────────────────────
 PIKEN_SQUARE = 40

@@ -136,7 +136,7 @@ farm = MultiboxFarm(
     BOT_NAME,
     outpost=0,
     legs=[],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Ssaresh's Kris Daggers.png",
+    icon="apps/py4gw/widgets/farming/_shared/ssareshs_kris_daggers.png",
     hard_mode=True,
     manage_inventory=False,
     loot_ms=8000,

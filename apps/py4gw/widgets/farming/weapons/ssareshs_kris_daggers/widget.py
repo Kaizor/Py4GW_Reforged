@@ -16,7 +16,7 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(-16458.88, 13664.13)], map_id=199, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Ssaresh's Kris Daggers.png",
+    icon="apps/py4gw/widgets/farming/_shared/ssareshs_kris_daggers.png",
     hard_mode=True,
     manage_inventory=False,
     loot_ms=8000,

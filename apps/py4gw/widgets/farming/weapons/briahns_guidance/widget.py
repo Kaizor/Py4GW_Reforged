@@ -11,7 +11,7 @@ farm = MultiboxFarm(
         map_id=419,
         path=[(18958, -16168), (15387, -15626), (12662, -14341), (7304, -12588)],
     )],
-    icon="apps/py4gw/engine/basics/assets/textures/Bots/briahns_guidance.png",
+    icon="apps/py4gw/widgets/farming/weapons/briahns_guidance/briahns_guidance.png",
     hard_mode=None,
     manage_inventory=False,
     way_back=(23805, -17117),

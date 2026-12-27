@@ -42,7 +42,7 @@ INI_FILENAME = 'PyQuishAI_BT.ini'
 MAP_PACKAGE = 'py4gw.widgets.endgame.vanquishing._shared.routes'
 TEXTURE = os.path.join(
     PySystem.Console.get_projects_path(),
-    'apps', 'py4gw', 'engine', 'basics', 'assets', 'textures', 'hearts_of_the_north', 'VQ_Helmet.png',
+    'apps/py4gw/widgets/endgame/vanquishing/_shared/vq_helmet.png',
 )
 
 

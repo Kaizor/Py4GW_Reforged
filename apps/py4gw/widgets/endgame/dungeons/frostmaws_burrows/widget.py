@@ -590,7 +590,7 @@ def _add_frostmaw_services(tree: BottingTree) -> None:
 run = MultiboxDungeonRun(
     name=MODULE_NAME,
     settings=Settings(f"{INI_PATH}/{INI_FILENAME}", "global"),
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Frostmaws2.png",
+    icon="apps/py4gw/widgets/endgame/dungeons/frostmaws_burrows/icon.png",
     dungeon_maps=DUNGEON_MAPS,
     drops=DROPS,
     statistics=RunStatistics(

@@ -68,8 +68,7 @@ from py4gw.widgets.campaigns.nightfall._shared.nightfall import total_xp_for_lev
 MODULE_NAME = "Nightfall Leveler BT"
 ICON_PATH = os.path.join(
     PySystem.Console.get_projects_path(),
-    "apps", "py4gw", "engine", "basics", "assets", "textures", "Module_Icons",
-    "Leveler - Nightfall.png",
+    "apps/py4gw/widgets/campaigns/nightfall/leveling/character_leveler/_shared/leveler_nightfall.png",
 )
 
 # ---------------------------------------------------------------------------

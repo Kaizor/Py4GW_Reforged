@@ -21,7 +21,7 @@
       "Built on Py4GW and the BottingTree framework by Apo and contributors."
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/arachni2.png",
+  "icon": "icon.png",
   "tags": [
     "Arachni's Haunt",
     "Dungeon",

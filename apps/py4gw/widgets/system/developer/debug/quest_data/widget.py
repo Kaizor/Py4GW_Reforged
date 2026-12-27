@@ -15,7 +15,7 @@ from py4gw.engine.systems.global_cache import GLOBAL_CACHE
 
 MODULE_NAME = "Quest Data Viewer"
 BASE_PATH = PySystem.Console.get_projects_path()
-TEXTURE_BASE_PATH = BASE_PATH + "\\apps\\py4gw\\engine\\basics\\assets\\textures\\Faction_Icons\\"
+TEXTURE_BASE_PATH = BASE_PATH + "\\apps\\py4gw\\widgets\\system\\developer\\_shared\\faction_icons\\"
 
 # ===============================
 # COLOR MAPS for quest markup tags

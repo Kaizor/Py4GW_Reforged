@@ -16,7 +16,7 @@
       "Developed by frenkey"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/layout manager.png",
+  "icon": "apps/py4gw/widgets/interface/client/_shared/layout_manager.png",
   "replaces": [
     "Guild Wars/MultiBoxing.py"
   ]

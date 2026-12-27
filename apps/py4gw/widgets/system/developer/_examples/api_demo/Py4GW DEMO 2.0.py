@@ -3,7 +3,7 @@ import PyImGui
 from py4gw.widgets.system.developer._examples.api_demo import registry
 
 MODULE_NAME = "Py4GW DEMO 2.0"
-MODULE_ICON = "apps/py4gw/engine/basics/assets/textures/Module_Icons/Py4GW.png"
+MODULE_ICON = "apps/py4gw/widgets/system/_shared/py4gw.png"
 
 
 #region Main Window

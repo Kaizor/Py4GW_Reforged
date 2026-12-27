@@ -20,7 +20,7 @@
       "Built on Py4GW and the BottingTree framework by Apo and contributors."
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/BDS.png",
+  "icon": "apps/py4gw/widgets/endgame/dungeons/shards_of_orr/_shared/bds.png",
   "tags": [
     "Shards of Orr",
     "Dungeon",

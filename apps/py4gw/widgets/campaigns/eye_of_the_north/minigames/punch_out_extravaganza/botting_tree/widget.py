@@ -53,8 +53,7 @@ BOT_NAME = "Kilroy Stoneskin"
 MODULE_NAME = "Kilroy BT Punch Out"
 ICON_PATH = os.path.join(
     PySystem.Console.get_projects_path(),
-    "apps", "py4gw", "engine", "basics", "assets", "textures", "Module_Icons",
-    "Leveler - Killroy Stoneskin.png",
+    "apps/py4gw/widgets/campaigns/eye_of_the_north/minigames/punch_out_extravaganza/_shared/leveler_killroy_stoneskin.png",
 )
 ROUTINE_NAME = "KilroyPunchOutSequence"
 

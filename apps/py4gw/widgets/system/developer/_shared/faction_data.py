@@ -10,7 +10,7 @@ from py4gw.engine.game.Player import Player
 
 #region FactionData
 BASE_PATH = PySystem.Console.get_projects_path()
-TEXTURE_BASE_PATH = BASE_PATH + "\\apps\\py4gw\\engine\\basics\\assets\\textures\\Faction_Icons\\"
+TEXTURE_BASE_PATH = BASE_PATH + "\\apps\\py4gw\\widgets\\system\\developer\\_shared\\faction_icons\\"
 
 class FactionNode:
     TEXTURE_PATHS = {

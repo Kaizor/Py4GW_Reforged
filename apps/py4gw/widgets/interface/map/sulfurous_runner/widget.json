@@ -19,7 +19,7 @@
       "Developed by frenkey"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Sulfurous_Haze.jpg",
+  "icon": "icon.jpg",
   "replaces": [
     "Automation/Bots/Runners/Sulfurous Runner.py"
   ]

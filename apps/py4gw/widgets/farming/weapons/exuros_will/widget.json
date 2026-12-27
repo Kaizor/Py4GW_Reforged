@@ -19,7 +19,7 @@
       "Developed by LeZgw"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Exuro's Will.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Weapons/Green_Unique/Staff/Exuro's Will.py"
   ]

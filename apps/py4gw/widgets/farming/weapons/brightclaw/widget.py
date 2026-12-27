@@ -21,6 +21,6 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(-7058, -10806)], map_id=201, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Brightclaw.png",
+    icon="apps/py4gw/widgets/farming/weapons/brightclaw/icon.png",
 )
 main = farm.main

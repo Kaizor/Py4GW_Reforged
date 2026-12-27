@@ -8,7 +8,7 @@ apps/py4gw/
   builds/     How each profession fights: one file per skill bar
   engine/     How it works underneath
     game_data/      Facts about the game: maps, items, creatures, quests, titles and their ids
-    basics/         Nothing to do with the game: colours, timers, saved settings, window parts, icons and fonts
+    basics/         Nothing to do with the game: colours, timers, saved settings, window parts, fonts
     game/           Reads and controls Guild Wars: agents, maps, party, items, skills
     systems/        Features many widgets rely on: HeroAI, looting, salvaging, the widget menu
     bot_building/   Ready-made bot actions: travel, fight, talk, form a party, restock

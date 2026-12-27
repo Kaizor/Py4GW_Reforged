@@ -26,7 +26,7 @@ MODULE_NAME = "Shared Memory Monitor"
   
 SMM = GLOBAL_CACHE.ShMem    
 BASE_PATH = PySystem.Console.get_projects_path()
-GAME_UI_TEXTURE_BASE_PATH = BASE_PATH + "\\apps\\py4gw\\engine\\basics\\assets\\textures\\Game UI\\"
+SKILL_IDENTIFIER_PICTURE = BASE_PATH + "\\apps\\py4gw\\widgets\\system\\developer\\debug\\shared_mem_monitor\\ui_skill_identifier.png"
 
 active_players :list[AccountStruct] = []
 
@@ -601,7 +601,7 @@ class HealthData:
             if self.player.AgentData.Is_Hexed:
                 PyImGui.set_cursor_pos((x, icon_y))
                 ImGui.DrawTextureExtended(
-                    texture_path=GAME_UI_TEXTURE_BASE_PATH + "ui_skill_identifier.png",
+                    texture_path=SKILL_IDENTIFIER_PICTURE,
                     size=(16, 16),
                     uv0=(0.125, 0.5),
                     uv1=(0.25, 0.75),
@@ -616,7 +616,7 @@ class HealthData:
             if self.player.AgentData.Is_Conditioned:
                 PyImGui.set_cursor_pos((x, icon_y))
                 ImGui.DrawTextureExtended(
-                    texture_path=GAME_UI_TEXTURE_BASE_PATH + "ui_skill_identifier.png",
+                    texture_path=SKILL_IDENTIFIER_PICTURE,
                     size=(16, 16),
                     uv0=(0.125, 0.5),
                     uv1=(0.25, 0.75),
@@ -631,7 +631,7 @@ class HealthData:
             if self.player.AgentData.Is_Enchanted:
                 PyImGui.set_cursor_pos((x, icon_y))
                 ImGui.DrawTextureExtended(
-                    texture_path=GAME_UI_TEXTURE_BASE_PATH + "ui_skill_identifier.png",
+                    texture_path=SKILL_IDENTIFIER_PICTURE,
                     size=(16, 16),
                     uv0=(0.625, 0.0),
                     uv1=(0.75, 0.25),
@@ -646,7 +646,7 @@ class HealthData:
             if self.player.AgentData.Is_WeaponSpelled:
                 PyImGui.set_cursor_pos((x, icon_y - 2))
                 ImGui.DrawTextureExtended(
-                    texture_path=GAME_UI_TEXTURE_BASE_PATH + "ui_skill_identifier.png",
+                    texture_path=SKILL_IDENTIFIER_PICTURE,
                     size=(20, 20),
                     uv0=(0.35, 0.5),
                     uv1=(0.5, 0.8),

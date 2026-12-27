@@ -17,7 +17,7 @@
       "Developed by frenkey"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/travel_cursor.png",
+  "icon": "icon.png",
   "replaces": [
     "Guild Wars/Travel.py"
   ]

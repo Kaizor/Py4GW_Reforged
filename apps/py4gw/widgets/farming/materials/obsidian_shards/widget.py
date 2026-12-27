@@ -31,7 +31,7 @@ from py4gw.widgets.farming.materials.obsidian_shards import loot_policy
 loot_policy = importlib.reload(loot_policy)
 
 BOT_NAME = 'Tower of Courage Obsidian Shard Farmer'
-MODULE_ICON = 'apps\\py4gw\\engine\\basics\\assets\\textures\\Module_Icons\\Tower of Courage Obsidian Shard Farmer.png'
+MODULE_ICON = 'apps\\py4gw\\widgets\\farming\\materials\\obsidian_shards\\icon.png'
 BOT_TEXTURE = os.path.join(PySystem.Console.get_projects_path(), MODULE_ICON)
 
 TEMPLE_OF_THE_AGES = name_to_map_id['Temple of the Ages']

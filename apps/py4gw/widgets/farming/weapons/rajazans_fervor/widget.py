@@ -32,7 +32,7 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(3200, 2499)], map_id=227, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Rajazan's Fervor.png",
+    icon="apps/py4gw/widgets/farming/weapons/rajazans_fervor/icon.png",
     manage_inventory=False,
     loot_ms=8000,
 )

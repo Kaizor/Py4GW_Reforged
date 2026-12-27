@@ -17,7 +17,7 @@
       "Contributors: Apo"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Switch Character.png",
+  "icon": "icon.png",
   "replaces": [
     "Guild Wars/Switch Character.py"
   ]

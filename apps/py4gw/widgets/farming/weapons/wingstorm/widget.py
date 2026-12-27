@@ -19,6 +19,6 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(-6268.25, 14450.51)], map_id=195, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Wingstorm.png",
+    icon="apps/py4gw/widgets/farming/weapons/wingstorm/icon.png",
 )
 main = farm.main

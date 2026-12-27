@@ -16,7 +16,7 @@ __all__ = ["main", "configure"]
 _INIT_OK = False
 _INIT_ERROR = None
 
-MODULE_ICON = "apps\\py4gw\\engine\\basics\\assets\\textures\\Module_Icons\\Pycons.png"
+MODULE_ICON = "apps\\py4gw\\widgets\\items\\consumables\\_shared\\pycons.png"
 PYCONS_SYNC_OPCODE_RELOAD_CONFIG = 1
 PYCONS_SYNC_OPCODE_RELOAD_RESULT = 2
 PYCONS_SYNC_OPCODE_SET_SELF_MBDP_TARGET = 3

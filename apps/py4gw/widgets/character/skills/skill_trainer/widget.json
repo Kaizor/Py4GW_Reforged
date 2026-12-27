@@ -6,7 +6,7 @@
     "TckTcm"
   ],
   "description": "Learn a skill from the skill trainer you are talking to, by its skill ID.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Skill Learner.png",
+  "icon": "apps/py4gw/widgets/character/skills/_shared/skill_learner.png",
   "replaces": [
     "Automation/Helpers/Dialogs/Skill Trainer.py"
   ]

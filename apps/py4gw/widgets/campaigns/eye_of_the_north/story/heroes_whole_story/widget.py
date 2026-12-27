@@ -50,7 +50,7 @@ from py4gw.widgets.campaigns.eye_of_the_north.minigames.norn_fighting_tournament
 
 ICON_PATH = os.path.join(
     PySystem.Console.get_projects_path(),
-    "apps", "py4gw", "engine", "basics", "assets", "textures", "Module_Icons", "eotn.png"
+    "apps/py4gw/widgets/campaigns/eye_of_the_north/story/_shared/eotn.png"
 )
 MAP_TIMEOUT_MS = 190_000
 OLAF_OLAFSON_MODEL_ID = 6403

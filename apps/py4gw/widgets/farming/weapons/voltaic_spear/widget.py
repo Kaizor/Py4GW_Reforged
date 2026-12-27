@@ -119,7 +119,7 @@ DROPS = (TrackedDrop("Voltaic Spear", int(ModelID.Voltaic_Spear.value), total_ke
 run = MultiboxDungeonRun(
     name=MODULE_NAME,
     settings=SETTINGS,
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Voltaicspear.png",
+    icon="apps/py4gw/widgets/farming/weapons/voltaic_spear/icon.png",
     # Conset, pcons and summoning stones are only used in this room, never on the way there.
     dungeon_maps=(JUSTICIAR_THOMMIS_ROOM,),
     drops=DROPS,

@@ -19,7 +19,7 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(-20335, -375)], map_id=113, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Kepkhet's Refuge.png",
+    icon="apps/py4gw/widgets/farming/weapons/kepkhets_refuge/icon.png",
     manage_inventory=False,
     loot_ms=8000,
 )

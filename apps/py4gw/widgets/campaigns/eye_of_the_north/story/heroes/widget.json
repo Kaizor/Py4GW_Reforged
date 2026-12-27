@@ -6,7 +6,7 @@
     "sky51100"
   ],
   "description": "Play the Eye of the North story with heroes. Older version of EotN Storyline BT.",
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/eotn.png",
+  "icon": "apps/py4gw/widgets/campaigns/eye_of_the_north/story/_shared/eotn.png",
   "replaces": [
     "Automation/Bots/Levelers/Eotn storyline bot.py"
   ]

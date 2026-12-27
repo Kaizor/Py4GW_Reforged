@@ -20,7 +20,7 @@
       "Contributors: Icefox"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Quest Auto Runner.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Runners/Quest Auto-Runner (Simple).py"
   ]

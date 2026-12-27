@@ -25,7 +25,7 @@
       "Stops safely in Guild Hall when the inventory checkpoint fails"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Tower of Courage Obsidian Shard Farmer.png",
+  "icon": "icon.png",
   "replaces": [
     "Automation/Bots/Farmers/Materials/Obsidian Shards/tower_of_courage_farmer.py"
   ]

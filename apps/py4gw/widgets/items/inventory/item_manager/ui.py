@@ -689,20 +689,21 @@ class UI:
                 ItemType.SpellcastingWeapon : UpgradeTexture(inherent=205889),
             }
 
+        dyes = os.path.join(PySystem.Console.get_projects_path(), "apps/py4gw/widgets/items/inventory/item_manager/dyes")
         self.dye_textures: dict[int, str] = {
-            DyeColor.NoColor: os.path.join(self.texture_path, "Dyes", "Gray.png"),
-            DyeColor.Blue: os.path.join(self.texture_path, "Dyes", "Blue.png"),
-            DyeColor.Green: os.path.join(self.texture_path, "Dyes", "Green.png"),
-            DyeColor.Purple: os.path.join(self.texture_path, "Dyes", "Purple.png"),
-            DyeColor.Red: os.path.join(self.texture_path, "Dyes", "Red.png"),
-            DyeColor.Yellow: os.path.join(self.texture_path, "Dyes", "Yellow.png"),
-            DyeColor.Brown: os.path.join(self.texture_path, "Dyes", "Brown.png"),
-            DyeColor.Orange: os.path.join(self.texture_path, "Dyes", "Orange.png"),
-            DyeColor.Silver: os.path.join(self.texture_path, "Dyes", "Silver.png"),
-            DyeColor.Black: os.path.join(self.texture_path, "Dyes", "Black.png"),
-            DyeColor.Gray: os.path.join(self.texture_path, "Dyes", "Gray.png"),
-            DyeColor.White: os.path.join(self.texture_path, "Dyes", "White.png"),
-            DyeColor.Pink: os.path.join(self.texture_path, "Dyes", "Pink.png"),
+            DyeColor.NoColor: os.path.join(dyes, "Gray.png"),
+            DyeColor.Blue: os.path.join(dyes, "Blue.png"),
+            DyeColor.Green: os.path.join(dyes, "Green.png"),
+            DyeColor.Purple: os.path.join(dyes, "Purple.png"),
+            DyeColor.Red: os.path.join(dyes, "Red.png"),
+            DyeColor.Yellow: os.path.join(dyes, "Yellow.png"),
+            DyeColor.Brown: os.path.join(dyes, "Brown.png"),
+            DyeColor.Orange: os.path.join(dyes, "Orange.png"),
+            DyeColor.Silver: os.path.join(dyes, "Silver.png"),
+            DyeColor.Black: os.path.join(dyes, "Black.png"),
+            DyeColor.Gray: os.path.join(dyes, "Gray.png"),
+            DyeColor.White: os.path.join(dyes, "White.png"),
+            DyeColor.Pink: os.path.join(dyes, "Pink.png"),
         }
 
         self._all_item_data_cache: list[ItemData] = []

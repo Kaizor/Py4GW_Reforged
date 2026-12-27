@@ -20,7 +20,7 @@
       "Your own markers by model ID"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Map Overlay.png",
+  "icon": "icon.png",
   "replaces": [
     "Guild Wars/Map Overlay.py"
   ]

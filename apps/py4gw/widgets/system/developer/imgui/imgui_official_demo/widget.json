@@ -19,7 +19,7 @@
       "Original Library: ocornut/imgui"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/ImGui.png",
+  "icon": "icon.png",
   "replaces": [
     "Coding/ImGui/ImGui Official DEMO.py"
   ]

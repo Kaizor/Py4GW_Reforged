@@ -14,6 +14,6 @@ farm = MultiboxFarm(
     legs=[
         Leg(exit=[(-11133.13, -18248.88)], map_id=202, path=ROUTE),
     ],
-    icon="apps/py4gw/engine/basics/assets/textures/Module_Icons/Hanaku's Focus.png",
+    icon="apps/py4gw/widgets/farming/weapons/hanakus_focus/icon.png",
 )
 main = farm.main

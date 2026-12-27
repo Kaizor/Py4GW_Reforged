@@ -11,7 +11,7 @@
       "Developed by Copephobia"
     ]
   },
-  "icon": "apps/py4gw/engine/basics/assets/textures/Module_Icons/Rollerbeetle Racing.jpg",
+  "icon": "icon.jpg",
   "replaces": [
     "Automation/Bots/Events/Rollerbeetle Racing.py"
   ]
