@@ -35,9 +35,7 @@ project_root = PySystem.Console.get_projects_path()
 first_run = True
 
 MODULE_NAME = "CombatPrep"
-BASE_DIR = os.path.join(project_root, "Widgets", "Config")
-INI_WIDGET_WINDOW_PATH = os.path.join(BASE_DIR, "combat_prep_window.ini")
-TEXTURES_PATH = os.path.join(BASE_DIR, 'textures/combat_prep')
+TEXTURES_PATH = os.path.join(project_root, "apps/py4gw/widgets/party/team/combat_prep")
 
 # Formation hotkey config (self-persisting JSON document; account scope)
 formations_cfg = JsonFactory("Widgets/CombatPrep/formation_hotkey.json")
